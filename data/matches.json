@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:00+00:00",
+ "updated": "2026-12-08T16:43+00:00",
  "source": "football-data.org",
  "demo": false,
  "season": "2026/27",
@@ -19,712 +19,6 @@
   "br": "Brasileirão"
  },
  "matches": [
-  {
-   "id": "fd558506",
-   "league": "sa",
-   "kickoff": "2026-12-07T17:30:00Z",
-   "home": {
-    "name": "Venezia FC",
-    "venue": {
-     "gp": 7,
-     "gf": 0.71,
-     "ga": 1.57,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 29,
-     "o25": 29,
-     "cs": 29,
-     "fts": 57
-    },
-    "overall": {
-     "gp": 13,
-     "gf": 0.62,
-     "ga": 1.92,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 31,
-     "o25": 38,
-     "cs": 15,
-     "fts": 62
-    },
-    "form": [
-     "L",
-     "L",
-     "W",
-     "L",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 20,
-      "pts": 7,
-      "p": 13,
-      "w": 2,
-      "d": 1,
-      "l": 10,
-      "gf": 8,
-      "ga": 25,
-      "size": 20
-     },
-     "home": {
-      "p": 7,
-      "w": 2,
-      "d": 1,
-      "l": 4,
-      "gf": 5,
-      "ga": 11,
-      "pts": 7,
-      "pos": 16,
-      "size": 20
-     },
-     "away": {
-      "p": 6,
-      "w": 0,
-      "d": 0,
-      "l": 6,
-      "gf": 3,
-      "ga": 14,
-      "pts": 0,
-      "pos": 20,
-      "size": 20
-     }
-    }
-   },
-   "away": {
-    "name": "Sassuolo",
-    "venue": {
-     "gp": 6,
-     "gf": 1.0,
-     "ga": 2.5,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 67,
-     "o25": 83,
-     "cs": 0,
-     "fts": 33
-    },
-    "overall": {
-     "gp": 13,
-     "gf": 1.23,
-     "ga": 2.38,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 69,
-     "o25": 69,
-     "cs": 8,
-     "fts": 31
-    },
-    "form": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 17,
-      "pts": 9,
-      "p": 13,
-      "w": 2,
-      "d": 3,
-      "l": 8,
-      "gf": 16,
-      "ga": 31,
-      "size": 20
-     },
-     "home": {
-      "p": 7,
-      "w": 2,
-      "d": 2,
-      "l": 3,
-      "gf": 10,
-      "ga": 16,
-      "pts": 8,
-      "pos": 13,
-      "size": 20
-     },
-     "away": {
-      "p": 6,
-      "w": 0,
-      "d": 1,
-      "l": 5,
-      "gf": 6,
-      "ga": 15,
-      "pts": 1,
-      "pos": 18,
-      "size": 20
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2022-03-06",
-     "home": "Venezia FC",
-     "away": "Sassuolo",
-     "hg": 1,
-     "ag": 4
-    },
-    {
-     "date": "2021-10-23",
-     "home": "Sassuolo",
-     "away": "Venezia FC",
-     "hg": 3,
-     "ag": 1
-    }
-   ]
-  },
-  {
-   "id": "fd558503",
-   "league": "sa",
-   "kickoff": "2026-12-07T19:45:00Z",
-   "home": {
-    "name": "Fiorentina",
-    "venue": {
-     "gp": 6,
-     "gf": 1.17,
-     "ga": 2.17,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 83,
-     "o25": 83,
-     "cs": 0,
-     "fts": 17
-    },
-    "overall": {
-     "gp": 13,
-     "gf": 1.31,
-     "ga": 2.23,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 69,
-     "o25": 85,
-     "cs": 0,
-     "fts": 31
-    },
-    "form": [
-     "D",
-     "W",
-     "D",
-     "L",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 16,
-      "pts": 9,
-      "p": 13,
-      "w": 2,
-      "d": 3,
-      "l": 8,
-      "gf": 17,
-      "ga": 29,
-      "size": 20
-     },
-     "home": {
-      "p": 6,
-      "w": 0,
-      "d": 3,
-      "l": 3,
-      "gf": 7,
-      "ga": 13,
-      "pts": 3,
-      "pos": 19,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 2,
-      "d": 0,
-      "l": 5,
-      "gf": 10,
-      "ga": 16,
-      "pts": 6,
-      "pos": 14,
-      "size": 20
-     }
-    }
-   },
-   "away": {
-    "name": "Cagliari",
-    "venue": {
-     "gp": 7,
-     "gf": 1.0,
-     "ga": 1.86,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 43,
-     "o25": 57,
-     "cs": 29,
-     "fts": 29
-    },
-    "overall": {
-     "gp": 13,
-     "gf": 0.77,
-     "ga": 1.38,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 31,
-     "o25": 31,
-     "cs": 31,
-     "fts": 38
-    },
-    "form": [
-     "L",
-     "L",
-     "W",
-     "L",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 12,
-      "pts": 16,
-      "p": 13,
-      "w": 5,
-      "d": 1,
-      "l": 7,
-      "gf": 10,
-      "ga": 18,
-      "size": 20
-     },
-     "home": {
-      "p": 6,
-      "w": 2,
-      "d": 1,
-      "l": 3,
-      "gf": 3,
-      "ga": 5,
-      "pts": 7,
-      "pos": 14,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 3,
-      "d": 0,
-      "l": 4,
-      "gf": 7,
-      "ga": 13,
-      "pts": 9,
-      "pos": 8,
-      "size": 20
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-01-24",
-     "home": "Fiorentina",
-     "away": "Cagliari",
-     "hg": 1,
-     "ag": 2
-    },
-    {
-     "date": "2025-08-24",
-     "home": "Cagliari",
-     "away": "Fiorentina",
-     "hg": 1,
-     "ag": 1
-    },
-    {
-     "date": "2025-04-23",
-     "home": "Cagliari",
-     "away": "Fiorentina",
-     "hg": 1,
-     "ag": 2
-    },
-    {
-     "date": "2024-12-08",
-     "home": "Fiorentina",
-     "away": "Cagliari",
-     "hg": 1,
-     "ag": 0
-    },
-    {
-     "date": "2024-05-23",
-     "home": "Cagliari",
-     "away": "Fiorentina",
-     "hg": 2,
-     "ag": 3
-    }
-   ]
-  },
-  {
-   "id": "fd564769",
-   "league": "ll",
-   "kickoff": "2026-12-07T20:00:00Z",
-   "home": {
-    "name": "Sevilla FC",
-    "venue": {
-     "gp": 7,
-     "gf": 1.14,
-     "ga": 1.14,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 57,
-     "o25": 43,
-     "cs": 43,
-     "fts": 14
-    },
-    "overall": {
-     "gp": 14,
-     "gf": 1.57,
-     "ga": 1.57,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 71,
-     "o25": 57,
-     "cs": 29,
-     "fts": 7
-    },
-    "form": [
-     "W",
-     "L",
-     "D",
-     "D",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 5,
-      "pts": 22,
-      "p": 14,
-      "w": 6,
-      "d": 4,
-      "l": 4,
-      "gf": 22,
-      "ga": 22,
-      "size": 20
-     },
-     "home": {
-      "p": 7,
-      "w": 3,
-      "d": 2,
-      "l": 2,
-      "gf": 8,
-      "ga": 8,
-      "pts": 11,
-      "pos": 12,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 3,
-      "d": 2,
-      "l": 2,
-      "gf": 14,
-      "ga": 14,
-      "pts": 11,
-      "pos": 8,
-      "size": 20
-     }
-    }
-   },
-   "away": {
-    "name": "Málaga",
-    "venue": {
-     "gp": 7,
-     "gf": 0.43,
-     "ga": 1.71,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 43,
-     "o25": 29,
-     "cs": 0,
-     "fts": 57
-    },
-    "overall": {
-     "gp": 14,
-     "gf": 0.86,
-     "ga": 2.0,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 64,
-     "o25": 43,
-     "cs": 7,
-     "fts": 36
-    },
-    "form": [
-     "D",
-     "L",
-     "L",
-     "L",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 20,
-      "pts": 5,
-      "p": 14,
-      "w": 0,
-      "d": 5,
-      "l": 9,
-      "gf": 12,
-      "ga": 28,
-      "size": 20
-     },
-     "home": {
-      "p": 7,
-      "w": 0,
-      "d": 3,
-      "l": 4,
-      "gf": 9,
-      "ga": 16,
-      "pts": 3,
-      "pos": 18,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 0,
-      "d": 2,
-      "l": 5,
-      "gf": 3,
-      "ga": 12,
-      "pts": 2,
-      "pos": 19,
-      "size": 20
-     }
-    }
-   },
-   "h2h": []
-  },
-  {
-   "id": "fd567367",
-   "league": "pp",
-   "kickoff": "2026-12-07T20:15:00Z",
-   "home": {
-    "name": "Alverca",
-    "venue": {
-     "gp": 6,
-     "gf": 1.0,
-     "ga": 1.17,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 67,
-     "o25": 33,
-     "cs": 17,
-     "fts": 17
-    },
-    "overall": {
-     "gp": 12,
-     "gf": 1.33,
-     "ga": 1.33,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 67,
-     "o25": 50,
-     "cs": 8,
-     "fts": 25
-    },
-    "form": [
-     "W",
-     "L",
-     "L",
-     "D",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 10,
-      "pts": 15,
-      "p": 12,
-      "w": 4,
-      "d": 3,
-      "l": 5,
-      "gf": 16,
-      "ga": 16,
-      "size": 18
-     },
-     "home": {
-      "p": 6,
-      "w": 1,
-      "d": 3,
-      "l": 2,
-      "gf": 6,
-      "ga": 7,
-      "pts": 6,
-      "pos": 14,
-      "size": 18
-     },
-     "away": {
-      "p": 6,
-      "w": 3,
-      "d": 0,
-      "l": 3,
-      "gf": 10,
-      "ga": 9,
-      "pts": 9,
-      "pos": 7,
-      "size": 18
-     }
-    }
-   },
-   "away": {
-    "name": "Moreirense",
-    "venue": {
-     "gp": 6,
-     "gf": 1.0,
-     "ga": 1.5,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 50,
-     "o25": 50,
-     "cs": 17,
-     "fts": 33
-    },
-    "overall": {
-     "gp": 12,
-     "gf": 1.08,
-     "ga": 1.67,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 50,
-     "o25": 58,
-     "cs": 8,
-     "fts": 42
-    },
-    "form": [
-     "L",
-     "W",
-     "W",
-     "L",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 12,
-      "pts": 14,
-      "p": 12,
-      "w": 4,
-      "d": 2,
-      "l": 6,
-      "gf": 13,
-      "ga": 20,
-      "size": 18
-     },
-     "home": {
-      "p": 6,
-      "w": 2,
-      "d": 1,
-      "l": 3,
-      "gf": 7,
-      "ga": 11,
-      "pts": 7,
-      "pos": 13,
-      "size": 18
-     },
-     "away": {
-      "p": 6,
-      "w": 2,
-      "d": 1,
-      "l": 3,
-      "gf": 6,
-      "ga": 9,
-      "pts": 7,
-      "pos": 12,
-      "size": 18
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-01-17",
-     "home": "Alverca",
-     "away": "Moreirense",
-     "hg": 2,
-     "ag": 1
-    },
-    {
-     "date": "2025-08-10",
-     "home": "Moreirense",
-     "away": "Alverca",
-     "hg": 2,
-     "ag": 1
-    }
-   ]
-  },
   {
    "id": "fd575413",
    "league": "cl",
@@ -4019,7 +3313,7 @@
       "gf": 11,
       "ga": 9,
       "pts": 13,
-      "pos": 8,
+      "pos": 9,
       "size": 20
      },
      "away": {
@@ -4096,7 +3390,7 @@
       "gf": 12,
       "ga": 7,
       "pts": 12,
-      "pos": 10,
+      "pos": 11,
       "size": 20
      },
      "away": {
@@ -6257,7 +5551,7 @@
     ],
     "table": {
      "total": {
-      "pos": 18,
+      "pos": 19,
       "pts": 9,
       "p": 14,
       "w": 2,
@@ -6275,7 +5569,7 @@
       "gf": 5,
       "ga": 14,
       "pts": 4,
-      "pos": 18,
+      "pos": 19,
       "size": 20
      },
      "away": {
@@ -6681,9 +5975,9 @@
      "fts": 0
     },
     "overall": {
-     "gp": 14,
-     "gf": 1.57,
-     "ga": 1.57,
+     "gp": 15,
+     "gf": 1.87,
+     "ga": 1.53,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -6691,39 +5985,39 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 71,
-     "o25": 57,
-     "cs": 29,
+     "btts": 73,
+     "o25": 60,
+     "cs": 27,
      "fts": 7
     },
     "form": [
-     "W",
      "L",
      "D",
      "D",
+     "W",
      "W"
     ],
     "table": {
      "total": {
       "pos": 5,
-      "pts": 22,
-      "p": 14,
-      "w": 6,
+      "pts": 25,
+      "p": 15,
+      "w": 7,
       "d": 4,
       "l": 4,
-      "gf": 22,
-      "ga": 22,
+      "gf": 28,
+      "ga": 23,
       "size": 20
      },
      "home": {
-      "p": 7,
-      "w": 3,
+      "p": 8,
+      "w": 4,
       "d": 2,
       "l": 2,
-      "gf": 8,
-      "ga": 8,
-      "pts": 11,
-      "pos": 12,
+      "gf": 14,
+      "ga": 9,
+      "pts": 14,
+      "pos": 6,
       "size": 20
      },
      "away": {
@@ -7002,7 +6296,7 @@
       "gf": 7,
       "ga": 9,
       "pts": 9,
-      "pos": 9,
+      "pos": 10,
       "size": 18
      },
      "away": {
@@ -7883,9 +7177,9 @@
      "fts": 50
     },
     "overall": {
-     "gp": 13,
-     "gf": 0.77,
-     "ga": 1.38,
+     "gp": 14,
+     "gf": 0.79,
+     "ga": 1.5,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -7893,15 +7187,15 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 31,
-     "o25": 31,
-     "cs": 31,
-     "fts": 38
+     "btts": 36,
+     "o25": 36,
+     "cs": 29,
+     "fts": 36
     },
     "form": [
      "L",
-     "L",
      "W",
+     "L",
      "L",
      "L"
     ],
@@ -7909,12 +7203,12 @@
      "total": {
       "pos": 12,
       "pts": 16,
-      "p": 13,
+      "p": 14,
       "w": 5,
       "d": 1,
-      "l": 7,
-      "gf": 10,
-      "ga": 18,
+      "l": 8,
+      "gf": 11,
+      "ga": 21,
       "size": 20
      },
      "home": {
@@ -7925,16 +7219,16 @@
       "gf": 3,
       "ga": 5,
       "pts": 7,
-      "pos": 14,
+      "pos": 15,
       "size": 20
      },
      "away": {
-      "p": 7,
+      "p": 8,
       "w": 3,
       "d": 0,
-      "l": 4,
-      "gf": 7,
-      "ga": 13,
+      "l": 5,
+      "gf": 8,
+      "ga": 16,
       "pts": 9,
       "pos": 8,
       "size": 20
@@ -7960,9 +7254,9 @@
      "fts": 67
     },
     "overall": {
-     "gp": 13,
-     "gf": 0.62,
-     "ga": 1.92,
+     "gp": 14,
+     "gf": 0.71,
+     "ga": 1.86,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -7970,39 +7264,39 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 31,
-     "o25": 38,
-     "cs": 15,
-     "fts": 62
+     "btts": 36,
+     "o25": 43,
+     "cs": 14,
+     "fts": 57
     },
     "form": [
      "L",
-     "L",
      "W",
      "L",
-     "D"
+     "D",
+     "W"
     ],
     "table": {
      "total": {
-      "pos": 20,
-      "pts": 7,
-      "p": 13,
-      "w": 2,
+      "pos": 17,
+      "pts": 10,
+      "p": 14,
+      "w": 3,
       "d": 1,
       "l": 10,
-      "gf": 8,
-      "ga": 25,
+      "gf": 10,
+      "ga": 26,
       "size": 20
      },
      "home": {
-      "p": 7,
-      "w": 2,
+      "p": 8,
+      "w": 3,
       "d": 1,
       "l": 4,
-      "gf": 5,
-      "ga": 11,
-      "pts": 7,
-      "pos": 16,
+      "gf": 7,
+      "ga": 12,
+      "pts": 10,
+      "pos": 12,
       "size": 20
      },
      "away": {
@@ -10743,7 +10037,7 @@
       "gf": 11,
       "ga": 9,
       "pts": 13,
-      "pos": 8,
+      "pos": 9,
       "size": 20
      },
      "away": {
@@ -11448,9 +10742,9 @@
    "away": {
     "name": "Sassuolo",
     "venue": {
-     "gp": 6,
+     "gp": 7,
      "gf": 1.0,
-     "ga": 2.5,
+     "ga": 2.43,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -11458,15 +10752,15 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 67,
-     "o25": 83,
+     "btts": 71,
+     "o25": 86,
      "cs": 0,
-     "fts": 33
+     "fts": 29
     },
     "overall": {
-     "gp": 13,
-     "gf": 1.23,
-     "ga": 2.38,
+     "gp": 14,
+     "gf": 1.21,
+     "ga": 2.36,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -11474,28 +10768,28 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 69,
-     "o25": 69,
-     "cs": 8,
-     "fts": 31
+     "btts": 71,
+     "o25": 71,
+     "cs": 7,
+     "fts": 29
     },
     "form": [
      "L",
      "L",
      "L",
-     "L",
-     "D"
+     "D",
+     "L"
     ],
     "table": {
      "total": {
-      "pos": 17,
+      "pos": 18,
       "pts": 9,
-      "p": 13,
+      "p": 14,
       "w": 2,
       "d": 3,
-      "l": 8,
-      "gf": 16,
-      "ga": 31,
+      "l": 9,
+      "gf": 17,
+      "ga": 33,
       "size": 20
      },
      "home": {
@@ -11506,16 +10800,16 @@
       "gf": 10,
       "ga": 16,
       "pts": 8,
-      "pos": 13,
+      "pos": 14,
       "size": 20
      },
      "away": {
-      "p": 6,
+      "p": 7,
       "w": 0,
       "d": 1,
-      "l": 5,
-      "gf": 6,
-      "ga": 15,
+      "l": 6,
+      "gf": 7,
+      "ga": 17,
       "pts": 1,
       "pos": 18,
       "size": 20
@@ -11576,9 +10870,9 @@
      "fts": 14
     },
     "overall": {
-     "gp": 14,
-     "gf": 0.86,
-     "ga": 2.0,
+     "gp": 15,
+     "gf": 0.87,
+     "ga": 2.27,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -11586,13 +10880,13 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 64,
-     "o25": 43,
+     "btts": 67,
+     "o25": 47,
      "cs": 7,
-     "fts": 36
+     "fts": 33
     },
     "form": [
-     "D",
+     "L",
      "L",
      "L",
      "L",
@@ -11602,12 +10896,12 @@
      "total": {
       "pos": 20,
       "pts": 5,
-      "p": 14,
+      "p": 15,
       "w": 0,
       "d": 5,
-      "l": 9,
-      "gf": 12,
-      "ga": 28,
+      "l": 10,
+      "gf": 13,
+      "ga": 34,
       "size": 20
      },
      "home": {
@@ -11622,12 +10916,12 @@
       "size": 20
      },
      "away": {
-      "p": 7,
+      "p": 8,
       "w": 0,
       "d": 2,
-      "l": 5,
-      "gf": 3,
-      "ga": 12,
+      "l": 6,
+      "gf": 4,
+      "ga": 18,
       "pts": 2,
       "pos": 19,
       "size": 20
@@ -12625,7 +11919,7 @@
       "gf": 8,
       "ga": 9,
       "pts": 9,
-      "pos": 12,
+      "pos": 13,
       "size": 20
      },
      "away": {
@@ -13548,7 +12842,7 @@
       "gf": 15,
       "ga": 15,
       "pts": 14,
-      "pos": 6,
+      "pos": 7,
       "size": 20
      },
      "away": {
@@ -14380,7 +13674,7 @@
       "gf": 17,
       "ga": 11,
       "pts": 13,
-      "pos": 7,
+      "pos": 8,
       "size": 20
      },
      "away": {
@@ -15562,7 +14856,7 @@
       "gf": 9,
       "ga": 13,
       "pts": 7,
-      "pos": 15,
+      "pos": 16,
       "size": 20
      },
      "away": {
@@ -16303,7 +15597,7 @@
       "gf": 12,
       "ga": 7,
       "pts": 12,
-      "pos": 10,
+      "pos": 11,
       "size": 20
      },
      "away": {
@@ -16463,7 +15757,7 @@
       "gf": 7,
       "ga": 14,
       "pts": 9,
-      "pos": 10,
+      "pos": 11,
       "size": 18
      },
      "away": {
@@ -16533,9 +15827,9 @@
      "fts": 50
     },
     "overall": {
-     "gp": 12,
-     "gf": 1.08,
-     "ga": 1.67,
+     "gp": 13,
+     "gf": 1.15,
+     "ga": 1.85,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -16543,15 +15837,15 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 50,
-     "o25": 58,
+     "btts": 54,
+     "o25": 62,
      "cs": 8,
-     "fts": 42
+     "fts": 38
     },
     "form": [
+     "W",
+     "W",
      "L",
-     "W",
-     "W",
      "L",
      "L"
     ],
@@ -16559,12 +15853,12 @@
      "total": {
       "pos": 12,
       "pts": 14,
-      "p": 12,
+      "p": 13,
       "w": 4,
       "d": 2,
-      "l": 6,
-      "gf": 13,
-      "ga": 20,
+      "l": 7,
+      "gf": 15,
+      "ga": 24,
       "size": 18
      },
      "home": {
@@ -16575,16 +15869,16 @@
       "gf": 7,
       "ga": 11,
       "pts": 7,
-      "pos": 13,
+      "pos": 14,
       "size": 18
      },
      "away": {
-      "p": 6,
+      "p": 7,
       "w": 2,
       "d": 1,
-      "l": 3,
-      "gf": 6,
-      "ga": 9,
+      "l": 4,
+      "gf": 8,
+      "ga": 13,
       "pts": 7,
       "pos": 12,
       "size": 18
@@ -16634,7 +15928,7 @@
     ],
     "table": {
      "total": {
-      "pos": 9,
+      "pos": 10,
       "pts": 16,
       "p": 13,
       "w": 4,
@@ -16652,7 +15946,7 @@
       "gf": 7,
       "ga": 8,
       "pts": 8,
-      "pos": 11,
+      "pos": 12,
       "size": 18
      },
      "away": {
@@ -17494,7 +16788,7 @@
     ],
     "table": {
      "total": {
-      "pos": 19,
+      "pos": 20,
       "pts": 8,
       "p": 14,
       "w": 2,
@@ -17512,7 +16806,7 @@
       "gf": 5,
       "ga": 13,
       "pts": 5,
-      "pos": 17,
+      "pos": 18,
       "size": 20
      },
      "away": {
@@ -17547,9 +16841,9 @@
      "fts": 43
     },
     "overall": {
-     "gp": 13,
-     "gf": 1.31,
-     "ga": 2.23,
+     "gp": 14,
+     "gf": 1.43,
+     "ga": 2.14,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -17557,39 +16851,39 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 69,
-     "o25": 85,
+     "btts": 71,
+     "o25": 86,
      "cs": 0,
-     "fts": 31
+     "fts": 29
     },
     "form": [
-     "D",
      "W",
      "D",
      "L",
-     "L"
+     "L",
+     "W"
     ],
     "table": {
      "total": {
       "pos": 16,
-      "pts": 9,
-      "p": 13,
-      "w": 2,
+      "pts": 12,
+      "p": 14,
+      "w": 3,
       "d": 3,
       "l": 8,
-      "gf": 17,
-      "ga": 29,
+      "gf": 20,
+      "ga": 30,
       "size": 20
      },
      "home": {
-      "p": 6,
-      "w": 0,
+      "p": 7,
+      "w": 1,
       "d": 3,
       "l": 3,
-      "gf": 7,
-      "ga": 13,
-      "pts": 3,
-      "pos": 19,
+      "gf": 10,
+      "ga": 14,
+      "pts": 6,
+      "pos": 17,
       "size": 20
      },
      "away": {
@@ -17701,7 +16995,7 @@
       "gf": 10,
       "ga": 15,
       "pts": 13,
-      "pos": 9,
+      "pos": 10,
       "size": 20
      },
      "away": {
@@ -17778,7 +17072,7 @@
       "gf": 8,
       "ga": 10,
       "pts": 12,
-      "pos": 11,
+      "pos": 12,
       "size": 20
      },
      "away": {
@@ -17932,9 +17226,9 @@
      "fts": 33
     },
     "overall": {
-     "gp": 12,
-     "gf": 1.33,
-     "ga": 1.33,
+     "gp": 13,
+     "gf": 1.54,
+     "ga": 1.38,
      "xg": null,
      "xga": null,
      "shots": null,
@@ -17942,39 +17236,39 @@
      "corners": null,
      "cards": null,
      "statsGp": 0,
-     "btts": 67,
-     "o25": 50,
+     "btts": 69,
+     "o25": 54,
      "cs": 8,
-     "fts": 25
+     "fts": 23
     },
     "form": [
-     "W",
      "L",
      "L",
      "D",
+     "W",
      "W"
     ],
     "table": {
      "total": {
-      "pos": 10,
-      "pts": 15,
-      "p": 12,
-      "w": 4,
+      "pos": 9,
+      "pts": 18,
+      "p": 13,
+      "w": 5,
       "d": 3,
       "l": 5,
-      "gf": 16,
-      "ga": 16,
+      "gf": 20,
+      "ga": 18,
       "size": 18
      },
      "home": {
-      "p": 6,
-      "w": 1,
+      "p": 7,
+      "w": 2,
       "d": 3,
       "l": 2,
-      "gf": 6,
-      "ga": 7,
-      "pts": 6,
-      "pos": 14,
+      "gf": 10,
+      "ga": 9,
+      "pts": 9,
+      "pos": 9,
       "size": 18
      },
      "away": {
@@ -19311,7 +18605,7 @@
       "gf": 9,
       "ga": 12,
       "pts": 8,
-      "pos": 12,
+      "pos": 13,
       "size": 18
      },
      "away": {
@@ -19362,6 +18656,929 @@
      "away": "Amadora",
      "hg": 2,
      "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd558497",
+   "league": "sa",
+   "kickoff": "2026-12-14T17:30:00Z",
+   "home": {
+    "name": "Atalanta",
+    "venue": {
+     "gp": 7,
+     "gf": 2.14,
+     "ga": 2.14,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 71,
+     "o25": 86,
+     "cs": 14,
+     "fts": 14
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.79,
+     "ga": 1.93,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 71,
+     "o25": 79,
+     "cs": 14,
+     "fts": 14
+    },
+    "form": [
+     "L",
+     "W",
+     "D",
+     "W",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 10,
+      "pts": 19,
+      "p": 14,
+      "w": 5,
+      "d": 4,
+      "l": 5,
+      "gf": 25,
+      "ga": 27,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 3,
+      "d": 2,
+      "l": 2,
+      "gf": 15,
+      "ga": 15,
+      "pts": 11,
+      "pos": 10,
+      "size": 20
+     },
+     "away": {
+      "p": 7,
+      "w": 2,
+      "d": 2,
+      "l": 3,
+      "gf": 10,
+      "ga": 12,
+      "pts": 8,
+      "pos": 11,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Genoa",
+    "venue": {
+     "gp": 6,
+     "gf": 0.83,
+     "ga": 1.67,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 33,
+     "o25": 50,
+     "cs": 17,
+     "fts": 50
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.07,
+     "ga": 1.57,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 21,
+     "fts": 29
+    },
+    "form": [
+     "W",
+     "L",
+     "W",
+     "L",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 11,
+      "pts": 17,
+      "p": 14,
+      "w": 5,
+      "d": 2,
+      "l": 7,
+      "gf": 15,
+      "ga": 22,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 3,
+      "d": 2,
+      "l": 3,
+      "gf": 10,
+      "ga": 12,
+      "pts": 11,
+      "pos": 11,
+      "size": 20
+     },
+     "away": {
+      "p": 6,
+      "w": 2,
+      "d": 0,
+      "l": 4,
+      "gf": 5,
+      "ga": 10,
+      "pts": 6,
+      "pos": 13,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-02",
+     "home": "Atalanta",
+     "away": "Genoa",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2025-12-21",
+     "home": "Genoa",
+     "away": "Atalanta",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2025-05-17",
+     "home": "Genoa",
+     "away": "Atalanta",
+     "hg": 2,
+     "ag": 3
+    },
+    {
+     "date": "2024-10-05",
+     "home": "Atalanta",
+     "away": "Genoa",
+     "hg": 5,
+     "ag": 1
+    }
+   ]
+  },
+  {
+   "id": "fd558496",
+   "league": "sa",
+   "kickoff": "2026-12-14T19:45:00Z",
+   "home": {
+    "name": "Juventus",
+    "venue": {
+     "gp": 7,
+     "gf": 2.14,
+     "ga": 0.57,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 14,
+     "o25": 43,
+     "cs": 71,
+     "fts": 14
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.64,
+     "ga": 1.07,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 29,
+     "o25": 43,
+     "cs": 50,
+     "fts": 21
+    },
+    "form": [
+     "W",
+     "D",
+     "W",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 7,
+      "pts": 24,
+      "p": 14,
+      "w": 7,
+      "d": 3,
+      "l": 4,
+      "gf": 23,
+      "ga": 15,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 5,
+      "d": 1,
+      "l": 1,
+      "gf": 15,
+      "ga": 4,
+      "pts": 16,
+      "pos": 6,
+      "size": 20
+     },
+     "away": {
+      "p": 7,
+      "w": 2,
+      "d": 2,
+      "l": 3,
+      "gf": 8,
+      "ga": 11,
+      "pts": 8,
+      "pos": 12,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Monza",
+    "venue": {
+     "gp": 7,
+     "gf": 1.14,
+     "ga": 2.86,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 86,
+     "o25": 86,
+     "cs": 0,
+     "fts": 14
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.57,
+     "ga": 2.07,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 79,
+     "cs": 21,
+     "fts": 14
+    },
+    "form": [
+     "L",
+     "L",
+     "W",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 14,
+      "pts": 13,
+      "p": 14,
+      "w": 4,
+      "d": 1,
+      "l": 9,
+      "gf": 22,
+      "ga": 29,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 4,
+      "d": 0,
+      "l": 3,
+      "gf": 14,
+      "ga": 9,
+      "pts": 12,
+      "pos": 8,
+      "size": 20
+     },
+     "away": {
+      "p": 7,
+      "w": 0,
+      "d": 1,
+      "l": 6,
+      "gf": 8,
+      "ga": 20,
+      "pts": 1,
+      "pos": 19,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2025-04-27",
+     "home": "Juventus",
+     "away": "Monza",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2024-12-22",
+     "home": "Monza",
+     "away": "Juventus",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2024-05-25",
+     "home": "Juventus",
+     "away": "Monza",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2023-12-01",
+     "home": "Monza",
+     "away": "Juventus",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2023-01-29",
+     "home": "Juventus",
+     "away": "Monza",
+     "hg": 0,
+     "ag": 2
+    }
+   ]
+  },
+  {
+   "id": "fd564778",
+   "league": "ll",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "home": {
+    "name": "Espanyol",
+    "venue": {
+     "gp": 7,
+     "gf": 0.86,
+     "ga": 1.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 43,
+     "o25": 43,
+     "cs": 43,
+     "fts": 43
+    },
+    "overall": {
+     "gp": 15,
+     "gf": 1.07,
+     "ga": 1.07,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 53,
+     "o25": 47,
+     "cs": 40,
+     "fts": 20
+    },
+    "form": [
+     "W",
+     "D",
+     "W",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 14,
+      "pts": 17,
+      "p": 15,
+      "w": 4,
+      "d": 5,
+      "l": 6,
+      "gf": 16,
+      "ga": 16,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 1,
+      "d": 3,
+      "l": 3,
+      "gf": 6,
+      "ga": 7,
+      "pts": 6,
+      "pos": 17,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 3,
+      "d": 2,
+      "l": 3,
+      "gf": 10,
+      "ga": 9,
+      "pts": 11,
+      "pos": 7,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Celta",
+    "venue": {
+     "gp": 7,
+     "gf": 0.43,
+     "ga": 1.43,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 43,
+     "o25": 43,
+     "cs": 43,
+     "fts": 57
+    },
+    "overall": {
+     "gp": 15,
+     "gf": 0.87,
+     "ga": 1.2,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 47,
+     "o25": 47,
+     "cs": 40,
+     "fts": 47
+    },
+    "form": [
+     "L",
+     "D",
+     "L",
+     "L",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 16,
+      "pts": 13,
+      "p": 15,
+      "w": 2,
+      "d": 7,
+      "l": 6,
+      "gf": 13,
+      "ga": 18,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 2,
+      "d": 3,
+      "l": 3,
+      "gf": 10,
+      "ga": 8,
+      "pts": 9,
+      "pos": 14,
+      "size": 20
+     },
+     "away": {
+      "p": 7,
+      "w": 0,
+      "d": 4,
+      "l": 3,
+      "gf": 3,
+      "ga": 10,
+      "pts": 4,
+      "pos": 17,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-14",
+     "home": "Espanyol",
+     "away": "Celta",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2025-11-30",
+     "home": "Celta",
+     "away": "Espanyol",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2025-04-12",
+     "home": "Celta",
+     "away": "Espanyol",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2024-11-30",
+     "home": "Espanyol",
+     "away": "Celta",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2023-03-18",
+     "home": "Espanyol",
+     "away": "Celta",
+     "hg": 1,
+     "ag": 3
+    }
+   ]
+  },
+  {
+   "id": "fd560684",
+   "league": "pl",
+   "kickoff": "2026-12-14T20:00:00Z",
+   "home": {
+    "name": "Hull City",
+    "venue": {
+     "gp": 7,
+     "gf": 1.43,
+     "ga": 0.86,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 57,
+     "o25": 29,
+     "cs": 43,
+     "fts": 14
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.36,
+     "ga": 1.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 36,
+     "cs": 36,
+     "fts": 21
+    },
+    "form": [
+     "L",
+     "W",
+     "W",
+     "D",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 9,
+      "pts": 21,
+      "p": 14,
+      "w": 5,
+      "d": 6,
+      "l": 3,
+      "gf": 19,
+      "ga": 14,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 2,
+      "d": 5,
+      "l": 0,
+      "gf": 10,
+      "ga": 6,
+      "pts": 11,
+      "pos": 11,
+      "size": 20
+     },
+     "away": {
+      "p": 7,
+      "w": 3,
+      "d": 1,
+      "l": 3,
+      "gf": 9,
+      "ga": 8,
+      "pts": 10,
+      "pos": 5,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Tottenham",
+    "venue": {
+     "gp": 6,
+     "gf": 0.83,
+     "ga": 0.83,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 17,
+     "o25": 17,
+     "cs": 50,
+     "fts": 50
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.14,
+     "ga": 0.93,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 36,
+     "o25": 21,
+     "cs": 43,
+     "fts": 36
+    },
+    "form": [
+     "L",
+     "W",
+     "W",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 10,
+      "pts": 20,
+      "p": 14,
+      "w": 5,
+      "d": 5,
+      "l": 4,
+      "gf": 16,
+      "ga": 13,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 3,
+      "d": 3,
+      "l": 2,
+      "gf": 11,
+      "ga": 8,
+      "pts": 12,
+      "pos": 8,
+      "size": 20
+     },
+     "away": {
+      "p": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "gf": 5,
+      "ga": 5,
+      "pts": 8,
+      "pos": 9,
+      "size": 20
+     }
+    }
+   },
+   "h2h": []
+  },
+  {
+   "id": "fd567381",
+   "league": "pp",
+   "kickoff": "2026-12-14T20:15:00Z",
+   "home": {
+    "name": "SL Benfica",
+    "venue": {
+     "gp": 6,
+     "gf": 2.33,
+     "ga": 0.67,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 67,
+     "cs": 50,
+     "fts": 0
+    },
+    "overall": {
+     "gp": 13,
+     "gf": 2.92,
+     "ga": 0.77,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 46,
+     "o25": 85,
+     "cs": 54,
+     "fts": 0
+    },
+    "form": [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 2,
+      "pts": 34,
+      "p": 13,
+      "w": 11,
+      "d": 1,
+      "l": 1,
+      "gf": 38,
+      "ga": 10,
+      "size": 18
+     },
+     "home": {
+      "p": 6,
+      "w": 5,
+      "d": 1,
+      "l": 0,
+      "gf": 14,
+      "ga": 4,
+      "pts": 16,
+      "pos": 2,
+      "size": 18
+     },
+     "away": {
+      "p": 7,
+      "w": 6,
+      "d": 0,
+      "l": 1,
+      "gf": 24,
+      "ga": 6,
+      "pts": 18,
+      "pos": 2,
+      "size": 18
+     }
+    }
+   },
+   "away": {
+    "name": "Braga",
+    "venue": {
+     "gp": 7,
+     "gf": 1.0,
+     "ga": 1.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 57,
+     "o25": 43,
+     "cs": 29,
+     "fts": 29
+    },
+    "overall": {
+     "gp": 13,
+     "gf": 1.31,
+     "ga": 1.08,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 54,
+     "o25": 54,
+     "cs": 38,
+     "fts": 15
+    },
+    "form": [
+     "L",
+     "W",
+     "W",
+     "D",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 7,
+      "pts": 21,
+      "p": 13,
+      "w": 6,
+      "d": 3,
+      "l": 4,
+      "gf": 17,
+      "ga": 14,
+      "size": 18
+     },
+     "home": {
+      "p": 6,
+      "w": 4,
+      "d": 0,
+      "l": 2,
+      "gf": 10,
+      "ga": 7,
+      "pts": 12,
+      "pos": 5,
+      "size": 18
+     },
+     "away": {
+      "p": 7,
+      "w": 2,
+      "d": 3,
+      "l": 2,
+      "gf": 7,
+      "ga": 7,
+      "pts": 9,
+      "pos": 9,
+      "size": 18
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-11",
+     "home": "SL Benfica",
+     "away": "Braga",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2025-12-28",
+     "home": "Braga",
+     "away": "SL Benfica",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2025-05-17",
+     "home": "Braga",
+     "away": "SL Benfica",
+     "hg": 1,
+     "ag": 1
     }
    ]
   }
