@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:40+00:00",
+ "updated": "2026-12-16T01:12+00:00",
  "source": "football-data.org",
  "demo": false,
  "season": "2026/27",
@@ -12451,6 +12451,362 @@
      "away": "Famalicão",
      "hg": 2,
      "ag": 2
+    }
+   ]
+  },
+  {
+   "id": "fd567384",
+   "league": "pp",
+   "kickoff": "2026-12-22T18:45:00Z",
+   "home": {
+    "name": "Braga",
+    "venue": {
+     "gp": 6,
+     "gf": 1.67,
+     "ga": 1.17,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 67,
+     "cs": 50,
+     "fts": 0
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.36,
+     "ga": 1.21,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 57,
+     "o25": 57,
+     "cs": 36,
+     "fts": 14
+    },
+    "form": [
+     "W",
+     "W",
+     "D",
+     "W",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 6,
+      "pts": 21,
+      "p": 14,
+      "w": 6,
+      "d": 3,
+      "l": 5,
+      "gf": 19,
+      "ga": 17,
+      "size": 18
+     },
+     "home": {
+      "p": 6,
+      "w": 4,
+      "d": 0,
+      "l": 2,
+      "gf": 10,
+      "ga": 7,
+      "pts": 12,
+      "pos": 6,
+      "size": 18
+     },
+     "away": {
+      "p": 8,
+      "w": 2,
+      "d": 3,
+      "l": 3,
+      "gf": 9,
+      "ga": 10,
+      "pts": 9,
+      "pos": 10,
+      "size": 18
+     }
+    }
+   },
+   "away": {
+    "name": "Acad. Viseu",
+    "venue": {
+     "gp": 7,
+     "gf": 1.43,
+     "ga": 1.29,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 57,
+     "o25": 57,
+     "cs": 29,
+     "fts": 14
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 1.29,
+     "ga": 1.36,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 64,
+     "cs": 14,
+     "fts": 21
+    },
+    "form": [
+     "W",
+     "L",
+     "L",
+     "L",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 8,
+      "pts": 21,
+      "p": 14,
+      "w": 6,
+      "d": 3,
+      "l": 5,
+      "gf": 18,
+      "ga": 19,
+      "size": 18
+     },
+     "home": {
+      "p": 7,
+      "w": 3,
+      "d": 1,
+      "l": 3,
+      "gf": 8,
+      "ga": 10,
+      "pts": 10,
+      "pos": 8,
+      "size": 18
+     },
+     "away": {
+      "p": 7,
+      "w": 3,
+      "d": 2,
+      "l": 2,
+      "gf": 10,
+      "ga": 9,
+      "pts": 11,
+      "pos": 5,
+      "size": 18
+     }
+    }
+   },
+   "h2h": []
+  },
+  {
+   "id": "fd567385",
+   "league": "pp",
+   "kickoff": "2026-12-22T20:45:00Z",
+   "home": {
+    "name": "Sporting CP",
+    "venue": {
+     "gp": 7,
+     "gf": 2.14,
+     "ga": 1.29,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 71,
+     "o25": 71,
+     "cs": 29,
+     "fts": 0
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 2.21,
+     "ga": 1.07,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 57,
+     "o25": 64,
+     "cs": 36,
+     "fts": 7
+    },
+    "form": [
+     "W",
+     "W",
+     "L",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 3,
+      "pts": 30,
+      "p": 14,
+      "w": 9,
+      "d": 3,
+      "l": 2,
+      "gf": 31,
+      "ga": 15,
+      "size": 18
+     },
+     "home": {
+      "p": 7,
+      "w": 5,
+      "d": 1,
+      "l": 1,
+      "gf": 15,
+      "ga": 9,
+      "pts": 16,
+      "pos": 3,
+      "size": 18
+     },
+     "away": {
+      "p": 7,
+      "w": 4,
+      "d": 2,
+      "l": 1,
+      "gf": 16,
+      "ga": 6,
+      "pts": 14,
+      "pos": 4,
+      "size": 18
+     }
+    }
+   },
+   "away": {
+    "name": "Estoril Praia",
+    "venue": {
+     "gp": 6,
+     "gf": 0.5,
+     "ga": 2.5,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 67,
+     "cs": 0,
+     "fts": 50
+    },
+    "overall": {
+     "gp": 13,
+     "gf": 0.62,
+     "ga": 1.77,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 46,
+     "o25": 46,
+     "cs": 23,
+     "fts": 46
+    },
+    "form": [
+     "L",
+     "L",
+     "L",
+     "D",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 18,
+      "pts": 6,
+      "p": 13,
+      "w": 1,
+      "d": 3,
+      "l": 9,
+      "gf": 8,
+      "ga": 23,
+      "size": 18
+     },
+     "home": {
+      "p": 7,
+      "w": 1,
+      "d": 3,
+      "l": 3,
+      "gf": 5,
+      "ga": 8,
+      "pts": 6,
+      "pos": 15,
+      "size": 18
+     },
+     "away": {
+      "p": 6,
+      "w": 0,
+      "d": 0,
+      "l": 6,
+      "gf": 3,
+      "ga": 15,
+      "pts": 0,
+      "pos": 18,
+      "size": 18
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-27",
+     "home": "Sporting CP",
+     "away": "Estoril Praia",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2025-09-27",
+     "home": "Estoril Praia",
+     "away": "Sporting CP",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2025-03-03",
+     "home": "Sporting CP",
+     "away": "Estoril Praia",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2024-09-27",
+     "home": "Estoril Praia",
+     "away": "Sporting CP",
+     "hg": 0,
+     "ag": 3
+    },
+    {
+     "date": "2024-05-11",
+     "home": "Estoril Praia",
+     "away": "Sporting CP",
+     "hg": 0,
+     "ag": 1
     }
    ]
   }
