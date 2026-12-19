@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:19+00:00",
+ "updated": "2026-12-19T10:46+00:00",
  "source": "football-data.org",
  "demo": false,
  "season": "2026/27",
@@ -19,929 +19,6 @@
   "br": "Brasileirão"
  },
  "matches": [
-  {
-   "id": "fd558482",
-   "league": "sa",
-   "kickoff": "2026-12-18T17:30:00Z",
-   "home": {
-    "name": "Frosinone",
-    "venue": {
-     "gp": 8,
-     "gf": 2.88,
-     "ga": 1.25,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 50,
-     "o25": 62,
-     "cs": 38,
-     "fts": 12
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 2.33,
-     "ga": 1.73,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 53,
-     "o25": 67,
-     "cs": 27,
-     "fts": 20
-    },
-    "form": [
-     "L",
-     "L",
-     "W",
-     "D",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 6,
-      "pts": 27,
-      "p": 15,
-      "w": 8,
-      "d": 3,
-      "l": 4,
-      "gf": 35,
-      "ga": 26,
-      "size": 20
-     },
-     "home": {
-      "p": 8,
-      "w": 6,
-      "d": 1,
-      "l": 1,
-      "gf": 23,
-      "ga": 10,
-      "pts": 19,
-      "pos": 4,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 2,
-      "d": 2,
-      "l": 3,
-      "gf": 12,
-      "ga": 16,
-      "pts": 8,
-      "pos": 13,
-      "size": 20
-     }
-    }
-   },
-   "away": {
-    "name": "Lazio",
-    "venue": {
-     "gp": 7,
-     "gf": 2.43,
-     "ga": 0.71,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 57,
-     "o25": 57,
-     "cs": 43,
-     "fts": 0
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 2.27,
-     "ga": 0.87,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 67,
-     "o25": 73,
-     "cs": 33,
-     "fts": 0
-    },
-    "form": [
-     "D",
-     "W",
-     "W",
-     "D",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 1,
-      "pts": 39,
-      "p": 15,
-      "w": 12,
-      "d": 3,
-      "l": 0,
-      "gf": 34,
-      "ga": 13,
-      "size": 20
-     },
-     "home": {
-      "p": 8,
-      "w": 6,
-      "d": 2,
-      "l": 0,
-      "gf": 17,
-      "ga": 8,
-      "pts": 20,
-      "pos": 2,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 6,
-      "d": 1,
-      "l": 0,
-      "gf": 17,
-      "ga": 5,
-      "pts": 19,
-      "pos": 1,
-      "size": 20
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2024-03-16",
-     "home": "Frosinone",
-     "away": "Lazio",
-     "hg": 2,
-     "ag": 3
-    },
-    {
-     "date": "2023-12-29",
-     "home": "Lazio",
-     "away": "Frosinone",
-     "hg": 3,
-     "ag": 1
-    }
-   ]
-  },
-  {
-   "id": "fd558794",
-   "league": "ed",
-   "kickoff": "2026-12-18T19:00:00Z",
-   "home": {
-    "name": "Telstar",
-    "venue": {
-     "gp": 8,
-     "gf": 1.75,
-     "ga": 2.62,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 88,
-     "o25": 88,
-     "cs": 0,
-     "fts": 12
-    },
-    "overall": {
-     "gp": 16,
-     "gf": 1.31,
-     "ga": 2.12,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 69,
-     "o25": 69,
-     "cs": 6,
-     "fts": 31
-    },
-    "form": [
-     "D",
-     "L",
-     "L",
-     "D",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 16,
-      "pts": 11,
-      "p": 16,
-      "w": 2,
-      "d": 5,
-      "l": 9,
-      "gf": 21,
-      "ga": 34,
-      "size": 18
-     },
-     "home": {
-      "p": 8,
-      "w": 1,
-      "d": 3,
-      "l": 4,
-      "gf": 14,
-      "ga": 21,
-      "pts": 6,
-      "pos": 14,
-      "size": 18
-     },
-     "away": {
-      "p": 8,
-      "w": 1,
-      "d": 2,
-      "l": 5,
-      "gf": 7,
-      "ga": 13,
-      "pts": 5,
-      "pos": 16,
-      "size": 18
-     }
-    }
-   },
-   "away": {
-    "name": "Willem II",
-    "venue": {
-     "gp": 8,
-     "gf": 1.0,
-     "ga": 3.25,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 88,
-     "o25": 75,
-     "cs": 0,
-     "fts": 12
-    },
-    "overall": {
-     "gp": 16,
-     "gf": 0.88,
-     "ga": 2.69,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 69,
-     "o25": 62,
-     "cs": 12,
-     "fts": 25
-    },
-    "form": [
-     "D",
-     "L",
-     "D",
-     "W",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 18,
-      "pts": 8,
-      "p": 16,
-      "w": 1,
-      "d": 5,
-      "l": 10,
-      "gf": 14,
-      "ga": 43,
-      "size": 18
-     },
-     "home": {
-      "p": 8,
-      "w": 1,
-      "d": 3,
-      "l": 4,
-      "gf": 6,
-      "ga": 17,
-      "pts": 6,
-      "pos": 15,
-      "size": 18
-     },
-     "away": {
-      "p": 8,
-      "w": 0,
-      "d": 2,
-      "l": 6,
-      "gf": 8,
-      "ga": 26,
-      "pts": 2,
-      "pos": 18,
-      "size": 18
-     }
-    }
-   },
-   "h2h": []
-  },
-  {
-   "id": "fd565894",
-   "league": "bl",
-   "kickoff": "2026-12-18T19:30:00Z",
-   "home": {
-    "name": "Bayern",
-    "venue": {
-     "gp": 6,
-     "gf": 3.67,
-     "ga": 0.83,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 67,
-     "o25": 67,
-     "cs": 33,
-     "fts": 0
-    },
-    "overall": {
-     "gp": 13,
-     "gf": 2.46,
-     "ga": 1.0,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 69,
-     "o25": 69,
-     "cs": 31,
-     "fts": 15
-    },
-    "form": [
-     "W",
-     "D",
-     "D",
-     "W",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 4,
-      "pts": 26,
-      "p": 13,
-      "w": 7,
-      "d": 5,
-      "l": 1,
-      "gf": 32,
-      "ga": 13,
-      "size": 18
-     },
-     "home": {
-      "p": 6,
-      "w": 4,
-      "d": 2,
-      "l": 0,
-      "gf": 22,
-      "ga": 5,
-      "pts": 14,
-      "pos": 4,
-      "size": 18
-     },
-     "away": {
-      "p": 7,
-      "w": 3,
-      "d": 3,
-      "l": 1,
-      "gf": 10,
-      "ga": 8,
-      "pts": 12,
-      "pos": 5,
-      "size": 18
-     }
-    }
-   },
-   "away": {
-    "name": "Bremen",
-    "venue": {
-     "gp": 6,
-     "gf": 1.33,
-     "ga": 2.0,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 83,
-     "o25": 67,
-     "cs": 0,
-     "fts": 17
-    },
-    "overall": {
-     "gp": 13,
-     "gf": 1.92,
-     "ga": 1.77,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 69,
-     "o25": 77,
-     "cs": 15,
-     "fts": 15
-    },
-    "form": [
-     "L",
-     "W",
-     "D",
-     "L",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 7,
-      "pts": 19,
-      "p": 13,
-      "w": 5,
-      "d": 4,
-      "l": 4,
-      "gf": 25,
-      "ga": 23,
-      "size": 18
-     },
-     "home": {
-      "p": 7,
-      "w": 4,
-      "d": 2,
-      "l": 1,
-      "gf": 17,
-      "ga": 11,
-      "pts": 14,
-      "pos": 7,
-      "size": 18
-     },
-     "away": {
-      "p": 6,
-      "w": 1,
-      "d": 2,
-      "l": 3,
-      "gf": 8,
-      "ga": 12,
-      "pts": 5,
-      "pos": 13,
-      "size": 18
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-02-14",
-     "home": "Bremen",
-     "away": "Bayern",
-     "hg": 0,
-     "ag": 3
-    },
-    {
-     "date": "2025-09-26",
-     "home": "Bayern",
-     "away": "Bremen",
-     "hg": 4,
-     "ag": 0
-    },
-    {
-     "date": "2025-02-07",
-     "home": "Bayern",
-     "away": "Bremen",
-     "hg": 3,
-     "ag": 0
-    },
-    {
-     "date": "2024-09-21",
-     "home": "Bremen",
-     "away": "Bayern",
-     "hg": 0,
-     "ag": 5
-    },
-    {
-     "date": "2024-01-21",
-     "home": "Bayern",
-     "away": "Bremen",
-     "hg": 0,
-     "ag": 1
-    }
-   ]
-  },
-  {
-   "id": "fd558486",
-   "league": "sa",
-   "kickoff": "2026-12-18T19:45:00Z",
-   "home": {
-    "name": "Lecce",
-    "venue": {
-     "gp": 7,
-     "gf": 0.86,
-     "ga": 2.14,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 57,
-     "o25": 71,
-     "cs": 0,
-     "fts": 43
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 0.93,
-     "ga": 1.87,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 40,
-     "o25": 60,
-     "cs": 20,
-     "fts": 40
-    },
-    "form": [
-     "D",
-     "L",
-     "L",
-     "W",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 15,
-      "pts": 13,
-      "p": 15,
-      "w": 4,
-      "d": 1,
-      "l": 10,
-      "gf": 14,
-      "ga": 28,
-      "size": 20
-     },
-     "home": {
-      "p": 7,
-      "w": 1,
-      "d": 0,
-      "l": 6,
-      "gf": 6,
-      "ga": 15,
-      "pts": 3,
-      "pos": 20,
-      "size": 20
-     },
-     "away": {
-      "p": 8,
-      "w": 3,
-      "d": 1,
-      "l": 4,
-      "gf": 8,
-      "ga": 13,
-      "pts": 10,
-      "pos": 7,
-      "size": 20
-     }
-    }
-   },
-   "away": {
-    "name": "Inter",
-    "venue": {
-     "gp": 7,
-     "gf": 2.43,
-     "ga": 2.0,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 71,
-     "o25": 71,
-     "cs": 29,
-     "fts": 0
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 2.87,
-     "ga": 1.6,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 67,
-     "o25": 80,
-     "cs": 33,
-     "fts": 0
-    },
-    "form": [
-     "W",
-     "D",
-     "W",
-     "D",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 2,
-      "pts": 34,
-      "p": 15,
-      "w": 10,
-      "d": 4,
-      "l": 1,
-      "gf": 43,
-      "ga": 24,
-      "size": 20
-     },
-     "home": {
-      "p": 8,
-      "w": 7,
-      "d": 1,
-      "l": 0,
-      "gf": 26,
-      "ga": 10,
-      "pts": 22,
-      "pos": 1,
-      "size": 20
-     },
-     "away": {
-      "p": 7,
-      "w": 3,
-      "d": 3,
-      "l": 1,
-      "gf": 17,
-      "ga": 14,
-      "pts": 12,
-      "pos": 6,
-      "size": 20
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-02-21",
-     "home": "Lecce",
-     "away": "Inter",
-     "hg": 0,
-     "ag": 2
-    },
-    {
-     "date": "2026-01-14",
-     "home": "Inter",
-     "away": "Lecce",
-     "hg": 1,
-     "ag": 0
-    },
-    {
-     "date": "2025-01-26",
-     "home": "Lecce",
-     "away": "Inter",
-     "hg": 0,
-     "ag": 4
-    },
-    {
-     "date": "2024-08-24",
-     "home": "Inter",
-     "away": "Lecce",
-     "hg": 2,
-     "ag": 0
-    },
-    {
-     "date": "2024-02-25",
-     "home": "Lecce",
-     "away": "Inter",
-     "hg": 0,
-     "ag": 4
-    }
-   ]
-  },
-  {
-   "id": "fd562021",
-   "league": "ch",
-   "kickoff": "2026-12-18T20:00:00Z",
-   "home": {
-    "name": "West Brom",
-    "venue": {
-     "gp": 10,
-     "gf": 1.5,
-     "ga": 0.8,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 60,
-     "o25": 30,
-     "cs": 30,
-     "fts": 10
-    },
-    "overall": {
-     "gp": 21,
-     "gf": 1.52,
-     "ga": 0.95,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 62,
-     "o25": 43,
-     "cs": 24,
-     "fts": 14
-    },
-    "form": [
-     "W",
-     "W",
-     "W",
-     "D",
-     "L"
-    ],
-    "table": {
-     "total": {
-      "pos": 4,
-      "pts": 39,
-      "p": 21,
-      "w": 11,
-      "d": 6,
-      "l": 4,
-      "gf": 32,
-      "ga": 20,
-      "size": 24
-     },
-     "home": {
-      "p": 10,
-      "w": 5,
-      "d": 4,
-      "l": 1,
-      "gf": 15,
-      "ga": 8,
-      "pts": 19,
-      "pos": 8,
-      "size": 24
-     },
-     "away": {
-      "p": 11,
-      "w": 6,
-      "d": 2,
-      "l": 3,
-      "gf": 17,
-      "ga": 12,
-      "pts": 20,
-      "pos": 1,
-      "size": 24
-     }
-    }
-   },
-   "away": {
-    "name": "Sheffield Utd",
-    "venue": {
-     "gp": 10,
-     "gf": 1.5,
-     "ga": 1.5,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 80,
-     "o25": 70,
-     "cs": 20,
-     "fts": 10
-    },
-    "overall": {
-     "gp": 21,
-     "gf": 1.57,
-     "ga": 1.14,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 62,
-     "o25": 57,
-     "cs": 33,
-     "fts": 14
-    },
-    "form": [
-     "D",
-     "D",
-     "D",
-     "D",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 8,
-      "pts": 32,
-      "p": 21,
-      "w": 8,
-      "d": 8,
-      "l": 5,
-      "gf": 33,
-      "ga": 24,
-      "size": 24
-     },
-     "home": {
-      "p": 11,
-      "w": 5,
-      "d": 4,
-      "l": 2,
-      "gf": 18,
-      "ga": 9,
-      "pts": 19,
-      "pos": 7,
-      "size": 24
-     },
-     "away": {
-      "p": 10,
-      "w": 3,
-      "d": 4,
-      "l": 3,
-      "gf": 15,
-      "ga": 15,
-      "pts": 13,
-      "pos": 11,
-      "size": 24
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-03-07",
-     "home": "Sheffield Utd",
-     "away": "West Brom",
-     "hg": 1,
-     "ag": 1
-    },
-    {
-     "date": "2025-12-12",
-     "home": "West Brom",
-     "away": "Sheffield Utd",
-     "hg": 2,
-     "ag": 0
-    },
-    {
-     "date": "2024-12-29",
-     "home": "Sheffield Utd",
-     "away": "West Brom",
-     "hg": 1,
-     "ag": 1
-    },
-    {
-     "date": "2024-12-08",
-     "home": "West Brom",
-     "away": "Sheffield Utd",
-     "hg": 2,
-     "ag": 2
-    },
-    {
-     "date": "2023-04-26",
-     "home": "Sheffield Utd",
-     "away": "West Brom",
-     "hg": 2,
-     "ag": 0
-    }
-   ]
-  },
   {
    "id": "fd560695",
    "league": "pl",
@@ -1273,7 +350,7 @@
       "gf": 28,
       "ga": 20,
       "pts": 22,
-      "pos": 5,
+      "pos": 6,
       "size": 24
      },
      "away": {
@@ -2588,7 +1665,7 @@
     ],
     "table": {
      "total": {
-      "pos": 2,
+      "pos": 3,
       "pts": 28,
       "p": 13,
       "w": 9,
@@ -2606,7 +1683,7 @@
       "gf": 17,
       "ga": 6,
       "pts": 15,
-      "pos": 3,
+      "pos": 4,
       "size": 18
      },
      "away": {
@@ -4134,7 +3211,7 @@
     ],
     "table": {
      "total": {
-      "pos": 3,
+      "pos": 4,
       "pts": 41,
       "p": 21,
       "w": 13,
@@ -4501,7 +3578,7 @@
       "gf": 20,
       "ga": 11,
       "pts": 19,
-      "pos": 6,
+      "pos": 7,
       "size": 24
      },
      "away": {
@@ -5250,7 +4327,7 @@
       "gf": 12,
       "ga": 2,
       "pts": 19,
-      "pos": 5,
+      "pos": 4,
       "size": 20
      },
      "away": {
@@ -5261,7 +4338,7 @@
       "gf": 13,
       "ga": 11,
       "pts": 13,
-      "pos": 5,
+      "pos": 6,
       "size": 20
      }
     }
@@ -5740,7 +4817,7 @@
       "gf": 24,
       "ga": 5,
       "pts": 15,
-      "pos": 2,
+      "pos": 3,
       "size": 18
      },
      "away": {
@@ -5817,7 +4894,7 @@
       "gf": 15,
       "ga": 7,
       "pts": 16,
-      "pos": 1,
+      "pos": 2,
       "size": 18
      },
      "away": {
@@ -5995,7 +5072,7 @@
     ],
     "table": {
      "total": {
-      "pos": 15,
+      "pos": 16,
       "pts": 13,
       "p": 15,
       "w": 3,
@@ -6311,7 +5388,7 @@
       "gf": 20,
       "ga": 9,
       "pts": 14,
-      "pos": 3,
+      "pos": 4,
       "size": 20
      }
     }
@@ -6692,7 +5769,7 @@
       "gf": 14,
       "ga": 21,
       "pts": 8,
-      "pos": 11,
+      "pos": 12,
       "size": 18
      },
      "away": {
@@ -7161,7 +6238,7 @@
       "gf": 14,
       "ga": 17,
       "pts": 7,
-      "pos": 12,
+      "pos": 13,
       "size": 18
      },
      "away": {
@@ -7332,7 +6409,7 @@
       "gf": 11,
       "ga": 8,
       "pts": 13,
-      "pos": 4,
+      "pos": 5,
       "size": 20
      }
     }
@@ -7600,7 +6677,7 @@
       "gf": 16,
       "ga": 22,
       "pts": 8,
-      "pos": 10,
+      "pos": 11,
       "size": 18
      },
      "away": {
@@ -8877,7 +7954,7 @@
     ],
     "table": {
      "total": {
-      "pos": 3,
+      "pos": 4,
       "pts": 27,
       "p": 13,
       "w": 8,
@@ -11064,7 +10141,7 @@
       "gf": 7,
       "ga": 17,
       "pts": 7,
-      "pos": 13,
+      "pos": 14,
       "size": 18
      },
      "away": {
