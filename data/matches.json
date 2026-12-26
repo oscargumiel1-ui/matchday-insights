@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:14+00:00",
+ "updated": "2026-12-26T11:41+00:00",
  "source": "football-data.org",
  "demo": false,
  "season": "2026/27",
@@ -9461,6 +9461,2603 @@
      "away": "Alverca",
      "hg": 4,
      "ag": 1
+    }
+   ]
+  },
+  {
+   "id": "fd562059",
+   "league": "ch",
+   "kickoff": "2027-01-01T12:30:00Z",
+   "home": {
+    "name": "Millwall",
+    "venue": {
+     "gp": 11,
+     "gf": 1.64,
+     "ga": 1.27,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 45,
+     "o25": 64,
+     "cs": 18,
+     "fts": 36
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.36,
+     "ga": 1.64,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 68,
+     "cs": 18,
+     "fts": 27
+    },
+    "form": [
+     "L",
+     "W",
+     "D",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 18,
+      "pts": 24,
+      "p": 22,
+      "w": 6,
+      "d": 6,
+      "l": 10,
+      "gf": 30,
+      "ga": 36,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 3,
+      "d": 4,
+      "l": 4,
+      "gf": 18,
+      "ga": 14,
+      "pts": 13,
+      "pos": 18,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 3,
+      "d": 2,
+      "l": 6,
+      "gf": 12,
+      "ga": 22,
+      "pts": 11,
+      "pos": 16,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Wolverhampton",
+    "venue": {
+     "gp": 11,
+     "gf": 1.36,
+     "ga": 1.27,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 55,
+     "cs": 27,
+     "fts": 18
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.73,
+     "ga": 1.09,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 59,
+     "cs": 32,
+     "fts": 9
+    },
+    "form": [
+     "D",
+     "W",
+     "W",
+     "D",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 2,
+      "pts": 42,
+      "p": 22,
+      "w": 12,
+      "d": 6,
+      "l": 4,
+      "gf": 38,
+      "ga": 24,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 7,
+      "d": 3,
+      "l": 1,
+      "gf": 23,
+      "ga": 10,
+      "pts": 24,
+      "pos": 4,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 5,
+      "d": 3,
+      "l": 3,
+      "gf": 15,
+      "ga": 14,
+      "pts": 18,
+      "pos": 4,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Wolverhampton",
+     "away": "Millwall",
+     "hg": 1,
+     "ag": 1
+    }
+   ]
+  },
+  {
+   "id": "fd562049",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Middlesbrough",
+    "venue": {
+     "gp": 11,
+     "gf": 2.09,
+     "ga": 1.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 64,
+     "cs": 36,
+     "fts": 0
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.86,
+     "ga": 1.09,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 59,
+     "o25": 55,
+     "cs": 32,
+     "fts": 14
+    },
+    "form": [
+     "L",
+     "D",
+     "W",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 1,
+      "pts": 45,
+      "p": 22,
+      "w": 13,
+      "d": 6,
+      "l": 3,
+      "gf": 41,
+      "ga": 24,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 8,
+      "d": 3,
+      "l": 0,
+      "gf": 23,
+      "ga": 11,
+      "pts": 27,
+      "pos": 2,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 5,
+      "d": 3,
+      "l": 3,
+      "gf": 18,
+      "ga": 13,
+      "pts": 18,
+      "pos": 3,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Preston NE",
+    "venue": {
+     "gp": 11,
+     "gf": 1.09,
+     "ga": 1.82,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 55,
+     "cs": 9,
+     "fts": 27
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.0,
+     "ga": 1.73,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 50,
+     "cs": 9,
+     "fts": 27
+    },
+    "form": [
+     "D",
+     "D",
+     "L",
+     "L",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 24,
+      "pts": 15,
+      "p": 22,
+      "w": 3,
+      "d": 6,
+      "l": 13,
+      "gf": 22,
+      "ga": 38,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 2,
+      "d": 2,
+      "l": 7,
+      "gf": 10,
+      "ga": 18,
+      "pts": 8,
+      "pos": 23,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 1,
+      "d": 4,
+      "l": 6,
+      "gf": 12,
+      "ga": 20,
+      "pts": 7,
+      "pos": 21,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Preston NE",
+     "away": "Middlesbrough",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2026-01-24",
+     "home": "Middlesbrough",
+     "away": "Preston NE",
+     "hg": 4,
+     "ag": 0
+    },
+    {
+     "date": "2025-09-13",
+     "home": "Preston NE",
+     "away": "Middlesbrough",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2025-01-25",
+     "home": "Preston NE",
+     "away": "Middlesbrough",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2024-09-14",
+     "home": "Middlesbrough",
+     "away": "Preston NE",
+     "hg": 1,
+     "ag": 1
+    }
+   ]
+  },
+  {
+   "id": "fd562050",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Southampton",
+    "venue": {
+     "gp": 11,
+     "gf": 2.55,
+     "ga": 0.73,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 55,
+     "cs": 36,
+     "fts": 9
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.82,
+     "ga": 1.23,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 73,
+     "o25": 50,
+     "cs": 23,
+     "fts": 9
+    },
+    "form": [
+     "W",
+     "L",
+     "D",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 6,
+      "pts": 35,
+      "p": 22,
+      "w": 11,
+      "d": 6,
+      "l": 5,
+      "gf": 40,
+      "ga": 27,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 9,
+      "d": 2,
+      "l": 0,
+      "gf": 28,
+      "ga": 8,
+      "pts": 29,
+      "pos": 1,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 2,
+      "d": 4,
+      "l": 5,
+      "gf": 12,
+      "ga": 19,
+      "pts": 10,
+      "pos": 18,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Cardiff",
+    "venue": {
+     "gp": 11,
+     "gf": 1.09,
+     "ga": 1.91,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 73,
+     "cs": 0,
+     "fts": 36
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.82,
+     "ga": 1.86,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 73,
+     "o25": 73,
+     "cs": 5,
+     "fts": 23
+    },
+    "form": [
+     "L",
+     "W",
+     "D",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 16,
+      "pts": 28,
+      "p": 22,
+      "w": 7,
+      "d": 7,
+      "l": 8,
+      "gf": 40,
+      "ga": 41,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 6,
+      "d": 4,
+      "l": 1,
+      "gf": 28,
+      "ga": 20,
+      "pts": 22,
+      "pos": 6,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 1,
+      "d": 3,
+      "l": 7,
+      "gf": 12,
+      "ga": 21,
+      "pts": 6,
+      "pos": 22,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Cardiff",
+     "away": "Southampton",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2024-04-20",
+     "home": "Cardiff",
+     "away": "Southampton",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2023-12-02",
+     "home": "Southampton",
+     "away": "Cardiff",
+     "hg": 2,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd562051",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Watford",
+    "venue": {
+     "gp": 11,
+     "gf": 1.18,
+     "ga": 1.27,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 55,
+     "cs": 27,
+     "fts": 27
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.0,
+     "ga": 1.73,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 18,
+     "fts": 41
+    },
+    "form": [
+     "D",
+     "L",
+     "D",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 20,
+      "pts": 20,
+      "p": 22,
+      "w": 5,
+      "d": 5,
+      "l": 12,
+      "gf": 22,
+      "ga": 38,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 2,
+      "l": 4,
+      "gf": 13,
+      "ga": 14,
+      "pts": 17,
+      "pos": 16,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 0,
+      "d": 3,
+      "l": 8,
+      "gf": 9,
+      "ga": 24,
+      "pts": 3,
+      "pos": 24,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "QPR",
+    "venue": {
+     "gp": 11,
+     "gf": 1.0,
+     "ga": 1.36,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 45,
+     "cs": 18,
+     "fts": 27
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.41,
+     "ga": 1.18,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 50,
+     "cs": 18,
+     "fts": 27
+    },
+    "form": [
+     "D",
+     "L",
+     "L",
+     "W",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 11,
+      "pts": 32,
+      "p": 22,
+      "w": 8,
+      "d": 8,
+      "l": 6,
+      "gf": 31,
+      "ga": 26,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 4,
+      "l": 2,
+      "gf": 20,
+      "ga": 11,
+      "pts": 19,
+      "pos": 9,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 3,
+      "d": 4,
+      "l": 4,
+      "gf": 11,
+      "ga": 15,
+      "pts": 13,
+      "pos": 12,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "QPR",
+     "away": "Watford",
+     "hg": 3,
+     "ag": 2
+    },
+    {
+     "date": "2026-04-03",
+     "home": "QPR",
+     "away": "Watford",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2025-08-16",
+     "home": "Watford",
+     "away": "QPR",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2025-01-01",
+     "home": "QPR",
+     "away": "Watford",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2024-11-30",
+     "home": "Watford",
+     "away": "QPR",
+     "hg": 0,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd562053",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Derby County",
+    "venue": {
+     "gp": 11,
+     "gf": 1.0,
+     "ga": 1.45,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 45,
+     "o25": 55,
+     "cs": 18,
+     "fts": 45
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 0.91,
+     "ga": 1.68,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 18,
+     "fts": 36
+    },
+    "form": [
+     "D",
+     "D",
+     "W",
+     "W",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 21,
+      "pts": 19,
+      "p": 22,
+      "w": 4,
+      "d": 7,
+      "l": 11,
+      "gf": 20,
+      "ga": 37,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 2,
+      "d": 4,
+      "l": 5,
+      "gf": 11,
+      "ga": 16,
+      "pts": 10,
+      "pos": 20,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 2,
+      "d": 3,
+      "l": 6,
+      "gf": 9,
+      "ga": 21,
+      "pts": 9,
+      "pos": 20,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Blackburn",
+    "venue": {
+     "gp": 11,
+     "gf": 1.27,
+     "ga": 1.91,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 73,
+     "cs": 27,
+     "fts": 18
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.41,
+     "ga": 1.55,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 68,
+     "o25": 73,
+     "cs": 23,
+     "fts": 14
+    },
+    "form": [
+     "W",
+     "L",
+     "D",
+     "L",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 15,
+      "pts": 29,
+      "p": 22,
+      "w": 8,
+      "d": 5,
+      "l": 9,
+      "gf": 31,
+      "ga": 34,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 6,
+      "d": 1,
+      "l": 4,
+      "gf": 17,
+      "ga": 13,
+      "pts": 19,
+      "pos": 12,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 2,
+      "d": 4,
+      "l": 5,
+      "gf": 14,
+      "ga": 21,
+      "pts": 10,
+      "pos": 17,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Blackburn",
+     "away": "Derby County",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2026-02-28",
+     "home": "Derby County",
+     "away": "Blackburn",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2025-11-08",
+     "home": "Blackburn",
+     "away": "Derby County",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2025-03-08",
+     "home": "Derby County",
+     "away": "Blackburn",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2024-08-09",
+     "home": "Blackburn",
+     "away": "Derby County",
+     "hg": 4,
+     "ag": 2
+    }
+   ]
+  },
+  {
+   "id": "fd562054",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Birmingham",
+    "venue": {
+     "gp": 11,
+     "gf": 2.18,
+     "ga": 1.55,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 82,
+     "cs": 27,
+     "fts": 9
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.68,
+     "ga": 1.18,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 64,
+     "cs": 32,
+     "fts": 18
+    },
+    "form": [
+     "L",
+     "L",
+     "D",
+     "W",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 5,
+      "pts": 36,
+      "p": 22,
+      "w": 10,
+      "d": 6,
+      "l": 6,
+      "gf": 37,
+      "ga": 26,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 4,
+      "d": 5,
+      "l": 2,
+      "gf": 24,
+      "ga": 17,
+      "pts": 17,
+      "pos": 14,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 6,
+      "d": 1,
+      "l": 4,
+      "gf": 13,
+      "ga": 9,
+      "pts": 19,
+      "pos": 2,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Portsmouth",
+    "venue": {
+     "gp": 11,
+     "gf": 0.73,
+     "ga": 0.73,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 36,
+     "o25": 18,
+     "cs": 36,
+     "fts": 45
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.05,
+     "ga": 1.09,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 45,
+     "o25": 36,
+     "cs": 27,
+     "fts": 36
+    },
+    "form": [
+     "L",
+     "L",
+     "W",
+     "L",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 14,
+      "pts": 29,
+      "p": 22,
+      "w": 8,
+      "d": 5,
+      "l": 9,
+      "gf": 23,
+      "ga": 24,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 1,
+      "l": 5,
+      "gf": 15,
+      "ga": 16,
+      "pts": 16,
+      "pos": 17,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 3,
+      "d": 4,
+      "l": 4,
+      "gf": 8,
+      "ga": 8,
+      "pts": 13,
+      "pos": 10,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Portsmouth",
+     "away": "Birmingham",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2026-05-02",
+     "home": "Portsmouth",
+     "away": "Birmingham",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Birmingham",
+     "away": "Portsmouth",
+     "hg": 4,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd562055",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "West Brom",
+    "venue": {
+     "gp": 11,
+     "gf": 1.55,
+     "ga": 0.73,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 27,
+     "cs": 36,
+     "fts": 9
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.55,
+     "ga": 0.91,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 59,
+     "o25": 41,
+     "cs": 27,
+     "fts": 14
+    },
+    "form": [
+     "W",
+     "W",
+     "D",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 3,
+      "pts": 42,
+      "p": 22,
+      "w": 12,
+      "d": 6,
+      "l": 4,
+      "gf": 34,
+      "ga": 20,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 6,
+      "d": 4,
+      "l": 1,
+      "gf": 17,
+      "ga": 8,
+      "pts": 22,
+      "pos": 5,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 6,
+      "d": 2,
+      "l": 3,
+      "gf": 17,
+      "ga": 12,
+      "pts": 20,
+      "pos": 1,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Stoke",
+    "venue": {
+     "gp": 11,
+     "gf": 1.36,
+     "ga": 1.64,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 73,
+     "o25": 64,
+     "cs": 9,
+     "fts": 18
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.45,
+     "ga": 1.14,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 55,
+     "cs": 36,
+     "fts": 14
+    },
+    "form": [
+     "L",
+     "W",
+     "L",
+     "W",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 4,
+      "pts": 42,
+      "p": 22,
+      "w": 13,
+      "d": 3,
+      "l": 6,
+      "gf": 32,
+      "ga": 25,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 8,
+      "d": 1,
+      "l": 2,
+      "gf": 17,
+      "ga": 7,
+      "pts": 25,
+      "pos": 3,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 5,
+      "d": 2,
+      "l": 4,
+      "gf": 15,
+      "ga": 18,
+      "pts": 17,
+      "pos": 7,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Stoke",
+     "away": "West Brom",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2026-02-07",
+     "home": "West Brom",
+     "away": "Stoke",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2025-08-30",
+     "home": "Stoke",
+     "away": "West Brom",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2025-01-18",
+     "home": "West Brom",
+     "away": "Stoke",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2024-08-24",
+     "home": "Stoke",
+     "away": "West Brom",
+     "hg": 1,
+     "ag": 2
+    }
+   ]
+  },
+  {
+   "id": "fd562056",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Norwich",
+    "venue": {
+     "gp": 11,
+     "gf": 1.82,
+     "ga": 1.45,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 82,
+     "o25": 64,
+     "cs": 0,
+     "fts": 18
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 2.0,
+     "ga": 1.5,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 73,
+     "o25": 73,
+     "cs": 9,
+     "fts": 18
+    },
+    "form": [
+     "D",
+     "D",
+     "D",
+     "D",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 9,
+      "pts": 32,
+      "p": 22,
+      "w": 9,
+      "d": 5,
+      "l": 8,
+      "gf": 44,
+      "ga": 33,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 2,
+      "l": 4,
+      "gf": 20,
+      "ga": 16,
+      "pts": 17,
+      "pos": 15,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 4,
+      "d": 3,
+      "l": 4,
+      "gf": 24,
+      "ga": 17,
+      "pts": 15,
+      "pos": 9,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Lincoln City",
+    "venue": {
+     "gp": 11,
+     "gf": 0.91,
+     "ga": 1.64,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 45,
+     "o25": 55,
+     "cs": 27,
+     "fts": 27
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.0,
+     "ga": 1.68,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 55,
+     "cs": 27,
+     "fts": 32
+    },
+    "form": [
+     "D",
+     "L",
+     "W",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 19,
+      "pts": 21,
+      "p": 22,
+      "w": 5,
+      "d": 6,
+      "l": 11,
+      "gf": 22,
+      "ga": 37,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 2,
+      "d": 4,
+      "l": 5,
+      "gf": 12,
+      "ga": 19,
+      "pts": 10,
+      "pos": 21,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 3,
+      "d": 2,
+      "l": 6,
+      "gf": 10,
+      "ga": 18,
+      "pts": 11,
+      "pos": 15,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-13",
+     "home": "Lincoln City",
+     "away": "Norwich",
+     "hg": 2,
+     "ag": 2
+    }
+   ]
+  },
+  {
+   "id": "fd562057",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Swansea",
+    "venue": {
+     "gp": 11,
+     "gf": 1.64,
+     "ga": 0.73,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 45,
+     "o25": 55,
+     "cs": 45,
+     "fts": 27
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.59,
+     "ga": 1.27,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 59,
+     "o25": 68,
+     "cs": 32,
+     "fts": 18
+    },
+    "form": [
+     "W",
+     "W",
+     "L",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 7,
+      "pts": 35,
+      "p": 22,
+      "w": 10,
+      "d": 5,
+      "l": 7,
+      "gf": 35,
+      "ga": 28,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 4,
+      "l": 2,
+      "gf": 18,
+      "ga": 8,
+      "pts": 19,
+      "pos": 8,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 5,
+      "d": 1,
+      "l": 5,
+      "gf": 17,
+      "ga": 20,
+      "pts": 16,
+      "pos": 8,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Charlton",
+    "venue": {
+     "gp": 11,
+     "gf": 0.73,
+     "ga": 2.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 55,
+     "cs": 0,
+     "fts": 45
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.0,
+     "ga": 1.41,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 50,
+     "cs": 18,
+     "fts": 36
+    },
+    "form": [
+     "L",
+     "W",
+     "L",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 17,
+      "pts": 25,
+      "p": 22,
+      "w": 6,
+      "d": 7,
+      "l": 9,
+      "gf": 22,
+      "ga": 31,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 4,
+      "l": 2,
+      "gf": 14,
+      "ga": 9,
+      "pts": 19,
+      "pos": 11,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 1,
+      "d": 3,
+      "l": 7,
+      "gf": 8,
+      "ga": 22,
+      "pts": 6,
+      "pos": 23,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Charlton",
+     "away": "Swansea",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2026-05-02",
+     "home": "Swansea",
+     "away": "Charlton",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Charlton",
+     "away": "Swansea",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2020-01-02",
+     "home": "Swansea",
+     "away": "Charlton",
+     "hg": 1,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd562058",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Wrexham",
+    "venue": {
+     "gp": 11,
+     "gf": 1.64,
+     "ga": 0.91,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 73,
+     "o25": 45,
+     "cs": 27,
+     "fts": 0
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.18,
+     "ga": 1.09,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 55,
+     "o25": 32,
+     "cs": 27,
+     "fts": 23
+    },
+    "form": [
+     "W",
+     "D",
+     "W",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 12,
+      "pts": 32,
+      "p": 22,
+      "w": 8,
+      "d": 8,
+      "l": 6,
+      "gf": 26,
+      "ga": 24,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 6,
+      "d": 3,
+      "l": 2,
+      "gf": 18,
+      "ga": 10,
+      "pts": 21,
+      "pos": 7,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 2,
+      "d": 5,
+      "l": 4,
+      "gf": 8,
+      "ga": 14,
+      "pts": 11,
+      "pos": 14,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Bolton",
+    "venue": {
+     "gp": 11,
+     "gf": 1.73,
+     "ga": 1.82,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 73,
+     "cs": 27,
+     "fts": 27
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.55,
+     "ga": 1.82,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 68,
+     "o25": 68,
+     "cs": 23,
+     "fts": 18
+    },
+    "form": [
+     "W",
+     "W",
+     "W",
+     "W",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 13,
+      "pts": 30,
+      "p": 22,
+      "w": 9,
+      "d": 3,
+      "l": 10,
+      "gf": 34,
+      "ga": 40,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 4,
+      "d": 1,
+      "l": 6,
+      "gf": 15,
+      "ga": 20,
+      "pts": 13,
+      "pos": 19,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 5,
+      "d": 2,
+      "l": 4,
+      "gf": 19,
+      "ga": 20,
+      "pts": 17,
+      "pos": 6,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-11",
+     "home": "Bolton",
+     "away": "Wrexham",
+     "hg": 1,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd562060",
+   "league": "ch",
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": {
+    "name": "Bristol City",
+    "venue": {
+     "gp": 11,
+     "gf": 0.73,
+     "ga": 2.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 45,
+     "o25": 45,
+     "cs": 9,
+     "fts": 45
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 0.91,
+     "ga": 1.86,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 9,
+     "fts": 45
+    },
+    "form": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 22,
+      "pts": 19,
+      "p": 22,
+      "w": 5,
+      "d": 4,
+      "l": 13,
+      "gf": 20,
+      "ga": 41,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 2,
+      "d": 1,
+      "l": 8,
+      "gf": 8,
+      "ga": 22,
+      "pts": 7,
+      "pos": 24,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 3,
+      "d": 3,
+      "l": 5,
+      "gf": 12,
+      "ga": 19,
+      "pts": 12,
+      "pos": 13,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "West Ham",
+    "venue": {
+     "gp": 11,
+     "gf": 2.0,
+     "ga": 1.27,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 64,
+     "o25": 55,
+     "cs": 27,
+     "fts": 9
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 2.0,
+     "ga": 1.27,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 59,
+     "o25": 55,
+     "cs": 32,
+     "fts": 9
+    },
+    "form": [
+     "W",
+     "D",
+     "L",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 8,
+      "pts": 34,
+      "p": 22,
+      "w": 9,
+      "d": 7,
+      "l": 6,
+      "gf": 44,
+      "ga": 28,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 2,
+      "l": 4,
+      "gf": 22,
+      "ga": 14,
+      "pts": 17,
+      "pos": 13,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 4,
+      "d": 5,
+      "l": 2,
+      "gf": 22,
+      "ga": 14,
+      "pts": 17,
+      "pos": 5,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "West Ham",
+     "away": "Bristol City",
+     "hg": 2,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd562052",
+   "league": "ch",
+   "kickoff": "2027-01-01T17:30:00Z",
+   "home": {
+    "name": "Burnley",
+    "venue": {
+     "gp": 11,
+     "gf": 1.27,
+     "ga": 1.64,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 82,
+     "o25": 55,
+     "cs": 9,
+     "fts": 18
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.36,
+     "ga": 1.95,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 77,
+     "o25": 59,
+     "cs": 14,
+     "fts": 14
+    },
+    "form": [
+     "W",
+     "D",
+     "D",
+     "L",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 23,
+      "pts": 17,
+      "p": 22,
+      "w": 2,
+      "d": 11,
+      "l": 9,
+      "gf": 30,
+      "ga": 43,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 0,
+      "d": 8,
+      "l": 3,
+      "gf": 14,
+      "ga": 18,
+      "pts": 8,
+      "pos": 22,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 2,
+      "d": 3,
+      "l": 6,
+      "gf": 16,
+      "ga": 25,
+      "pts": 9,
+      "pos": 19,
+      "size": 24
+     }
+    }
+   },
+   "away": {
+    "name": "Sheffield Utd",
+    "venue": {
+     "gp": 11,
+     "gf": 1.36,
+     "ga": 1.55,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 73,
+     "o25": 64,
+     "cs": 18,
+     "fts": 18
+    },
+    "overall": {
+     "gp": 22,
+     "gf": 1.5,
+     "ga": 1.18,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 59,
+     "o25": 55,
+     "cs": 32,
+     "fts": 18
+    },
+    "form": [
+     "D",
+     "D",
+     "D",
+     "W",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 10,
+      "pts": 32,
+      "p": 22,
+      "w": 8,
+      "d": 8,
+      "l": 6,
+      "gf": 33,
+      "ga": 26,
+      "size": 24
+     },
+     "home": {
+      "p": 11,
+      "w": 5,
+      "d": 4,
+      "l": 2,
+      "gf": 18,
+      "ga": 9,
+      "pts": 19,
+      "pos": 10,
+      "size": 24
+     },
+     "away": {
+      "p": 11,
+      "w": 3,
+      "d": 4,
+      "l": 4,
+      "gf": 15,
+      "ga": 17,
+      "pts": 13,
+      "pos": 11,
+      "size": 24
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-12",
+     "home": "Sheffield Utd",
+     "away": "Burnley",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2025-04-21",
+     "home": "Burnley",
+     "away": "Sheffield Utd",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Sheffield Utd",
+     "away": "Burnley",
+     "hg": 0,
+     "ag": 2
+    },
+    {
+     "date": "2024-04-20",
+     "home": "Sheffield Utd",
+     "away": "Burnley",
+     "hg": 1,
+     "ag": 4
+    },
+    {
+     "date": "2023-12-02",
+     "home": "Burnley",
+     "away": "Sheffield Utd",
+     "hg": 5,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd560724",
+   "league": "pl",
+   "kickoff": "2027-01-01T20:00:00Z",
+   "home": {
+    "name": "Leeds United",
+    "venue": {
+     "gp": 8,
+     "gf": 1.88,
+     "ga": 0.5,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 50,
+     "fts": 12
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 1.38,
+     "ga": 0.75,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 44,
+     "o25": 38,
+     "cs": 44,
+     "fts": 31
+    },
+    "form": [
+     "W",
+     "L",
+     "W",
+     "D",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 5,
+      "pts": 27,
+      "p": 16,
+      "w": 7,
+      "d": 6,
+      "l": 3,
+      "gf": 22,
+      "ga": 12,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 5,
+      "d": 3,
+      "l": 0,
+      "gf": 15,
+      "ga": 4,
+      "pts": 18,
+      "pos": 4,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 2,
+      "d": 3,
+      "l": 3,
+      "gf": 7,
+      "ga": 8,
+      "pts": 9,
+      "pos": 10,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Everton",
+    "venue": {
+     "gp": 9,
+     "gf": 0.78,
+     "ga": 1.67,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 56,
+     "o25": 56,
+     "cs": 22,
+     "fts": 33
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 1.12,
+     "ga": 1.44,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 56,
+     "o25": 50,
+     "cs": 25,
+     "fts": 25
+    },
+    "form": [
+     "D",
+     "L",
+     "D",
+     "L",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 14,
+      "pts": 18,
+      "p": 16,
+      "w": 4,
+      "d": 6,
+      "l": 6,
+      "gf": 18,
+      "ga": 23,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 3,
+      "d": 3,
+      "l": 1,
+      "gf": 11,
+      "ga": 8,
+      "pts": 12,
+      "pos": 10,
+      "size": 20
+     },
+     "away": {
+      "p": 9,
+      "w": 1,
+      "d": 3,
+      "l": 5,
+      "gf": 7,
+      "ga": 15,
+      "pts": 6,
+      "pos": 15,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-01-26",
+     "home": "Everton",
+     "away": "Leeds United",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2025-08-18",
+     "home": "Leeds United",
+     "away": "Everton",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2023-02-18",
+     "home": "Everton",
+     "away": "Leeds United",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-08-30",
+     "home": "Leeds United",
+     "away": "Everton",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2022-02-12",
+     "home": "Everton",
+     "away": "Leeds United",
+     "hg": 3,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd558473",
+   "league": "sa",
+   "kickoff": "2027-01-02T11:30:00Z",
+   "home": {
+    "name": "Cagliari",
+    "venue": {
+     "gp": 7,
+     "gf": 0.43,
+     "ga": 0.71,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 14,
+     "o25": 0,
+     "cs": 43,
+     "fts": 57
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 0.69,
+     "ga": 1.38,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 31,
+     "o25": 31,
+     "cs": 31,
+     "fts": 44
+    },
+    "form": [
+     "L",
+     "L",
+     "L",
+     "D",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 13,
+      "pts": 17,
+      "p": 16,
+      "w": 5,
+      "d": 2,
+      "l": 9,
+      "gf": 11,
+      "ga": 22,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 2,
+      "d": 2,
+      "l": 3,
+      "gf": 3,
+      "ga": 5,
+      "pts": 8,
+      "pos": 16,
+      "size": 20
+     },
+     "away": {
+      "p": 9,
+      "w": 3,
+      "d": 0,
+      "l": 6,
+      "gf": 8,
+      "ga": 17,
+      "pts": 9,
+      "pos": 11,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Genoa",
+    "venue": {
+     "gp": 7,
+     "gf": 0.71,
+     "ga": 1.86,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 29,
+     "o25": 57,
+     "cs": 14,
+     "fts": 57
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 0.94,
+     "ga": 1.69,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 44,
+     "o25": 50,
+     "cs": 19,
+     "fts": 38
+    },
+    "form": [
+     "W",
+     "L",
+     "D",
+     "L",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 14,
+      "pts": 17,
+      "p": 16,
+      "w": 5,
+      "d": 2,
+      "l": 9,
+      "gf": 15,
+      "ga": 27,
+      "size": 20
+     },
+     "home": {
+      "p": 9,
+      "w": 3,
+      "d": 2,
+      "l": 4,
+      "gf": 10,
+      "ga": 14,
+      "pts": 11,
+      "pos": 12,
+      "size": 20
+     },
+     "away": {
+      "p": 7,
+      "w": 2,
+      "d": 0,
+      "l": 5,
+      "gf": 5,
+      "ga": 13,
+      "pts": 6,
+      "pos": 17,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-01-12",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hg": 3,
+     "ag": 0
+    },
+    {
+     "date": "2025-11-22",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "hg": 3,
+     "ag": 3
+    },
+    {
+     "date": "2025-03-07",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2024-11-24",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2024-04-29",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hg": 3,
+     "ag": 0
     }
    ]
   }
