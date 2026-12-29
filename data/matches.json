@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:18+00:00",
+ "updated": "2026-12-29T13:32+00:00",
  "source": "football-data.org",
  "demo": false,
  "season": "2026/27",
@@ -19,587 +19,6 @@
   "br": "Brasileirão"
  },
  "matches": [
-  {
-   "id": "fd567399",
-   "league": "pp",
-   "kickoff": "2026-12-28T18:00:00Z",
-   "home": {
-    "name": "Marítimo",
-    "venue": {
-     "gp": 7,
-     "gf": 0.86,
-     "ga": 1.86,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 57,
-     "o25": 71,
-     "cs": 14,
-     "fts": 29
-    },
-    "overall": {
-     "gp": 14,
-     "gf": 1.0,
-     "ga": 2.07,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 71,
-     "o25": 71,
-     "cs": 7,
-     "fts": 21
-    },
-    "form": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 17,
-      "pts": 9,
-      "p": 14,
-      "w": 2,
-      "d": 3,
-      "l": 9,
-      "gf": 14,
-      "ga": 29,
-      "size": 18
-     },
-     "home": {
-      "p": 7,
-      "w": 1,
-      "d": 1,
-      "l": 5,
-      "gf": 6,
-      "ga": 13,
-      "pts": 4,
-      "pos": 17,
-      "size": 18
-     },
-     "away": {
-      "p": 7,
-      "w": 1,
-      "d": 2,
-      "l": 4,
-      "gf": 8,
-      "ga": 16,
-      "pts": 5,
-      "pos": 16,
-      "size": 18
-     }
-    }
-   },
-   "away": {
-    "name": "Braga",
-    "venue": {
-     "gp": 8,
-     "gf": 1.12,
-     "ga": 1.25,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 62,
-     "o25": 50,
-     "cs": 25,
-     "fts": 25
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 1.47,
-     "ga": 1.27,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 60,
-     "o25": 60,
-     "cs": 33,
-     "fts": 13
-    },
-    "form": [
-     "W",
-     "D",
-     "W",
-     "L",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 5,
-      "pts": 24,
-      "p": 15,
-      "w": 7,
-      "d": 3,
-      "l": 5,
-      "gf": 22,
-      "ga": 19,
-      "size": 18
-     },
-     "home": {
-      "p": 7,
-      "w": 5,
-      "d": 0,
-      "l": 2,
-      "gf": 13,
-      "ga": 9,
-      "pts": 15,
-      "pos": 4,
-      "size": 18
-     },
-     "away": {
-      "p": 8,
-      "w": 2,
-      "d": 3,
-      "l": 3,
-      "gf": 9,
-      "ga": 10,
-      "pts": 9,
-      "pos": 10,
-      "size": 18
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2023-02-12",
-     "home": "Marítimo",
-     "away": "Braga",
-     "hg": 1,
-     "ag": 2
-    },
-    {
-     "date": "2022-08-21",
-     "home": "Braga",
-     "away": "Marítimo",
-     "hg": 5,
-     "ag": 0
-    },
-    {
-     "date": "2022-01-15",
-     "home": "Braga",
-     "away": "Marítimo",
-     "hg": 0,
-     "ag": 1
-    },
-    {
-     "date": "2021-08-07",
-     "home": "Marítimo",
-     "away": "Braga",
-     "hg": 0,
-     "ag": 2
-    },
-    {
-     "date": "2021-04-29",
-     "home": "Marítimo",
-     "away": "Braga",
-     "hg": 1,
-     "ag": 0
-    }
-   ]
-  },
-  {
-   "id": "fd567398",
-   "league": "pp",
-   "kickoff": "2026-12-28T18:45:00Z",
-   "home": {
-    "name": "Gil Vicente",
-    "venue": {
-     "gp": 8,
-     "gf": 1.0,
-     "ga": 1.0,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 25,
-     "o25": 25,
-     "cs": 38,
-     "fts": 50
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 1.0,
-     "ga": 0.93,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 33,
-     "o25": 33,
-     "cs": 40,
-     "fts": 40
-    },
-    "form": [
-     "W",
-     "W",
-     "L",
-     "L",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 6,
-      "pts": 24,
-      "p": 15,
-      "w": 7,
-      "d": 3,
-      "l": 5,
-      "gf": 15,
-      "ga": 14,
-      "size": 18
-     },
-     "home": {
-      "p": 8,
-      "w": 3,
-      "d": 2,
-      "l": 3,
-      "gf": 8,
-      "ga": 8,
-      "pts": 11,
-      "pos": 8,
-      "size": 18
-     },
-     "away": {
-      "p": 7,
-      "w": 4,
-      "d": 1,
-      "l": 2,
-      "gf": 7,
-      "ga": 6,
-      "pts": 13,
-      "pos": 5,
-      "size": 18
-     }
-    }
-   },
-   "away": {
-    "name": "Arouca",
-    "venue": {
-     "gp": 8,
-     "gf": 0.88,
-     "ga": 1.12,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 38,
-     "o25": 25,
-     "cs": 38,
-     "fts": 38
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 1.13,
-     "ga": 0.87,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 40,
-     "o25": 33,
-     "cs": 47,
-     "fts": 27
-    },
-    "form": [
-     "L",
-     "D",
-     "L",
-     "D",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 7,
-      "pts": 23,
-      "p": 15,
-      "w": 6,
-      "d": 5,
-      "l": 4,
-      "gf": 17,
-      "ga": 13,
-      "size": 18
-     },
-     "home": {
-      "p": 7,
-      "w": 4,
-      "d": 2,
-      "l": 1,
-      "gf": 10,
-      "ga": 4,
-      "pts": 14,
-      "pos": 5,
-      "size": 18
-     },
-     "away": {
-      "p": 8,
-      "w": 2,
-      "d": 3,
-      "l": 3,
-      "gf": 7,
-      "ga": 9,
-      "pts": 9,
-      "pos": 11,
-      "size": 18
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-05-11",
-     "home": "Gil Vicente",
-     "away": "Arouca",
-     "hg": 1,
-     "ag": 3
-    },
-    {
-     "date": "2025-12-28",
-     "home": "Arouca",
-     "away": "Gil Vicente",
-     "hg": 2,
-     "ag": 2
-    },
-    {
-     "date": "2025-05-10",
-     "home": "Gil Vicente",
-     "away": "Arouca",
-     "hg": 1,
-     "ag": 1
-    },
-    {
-     "date": "2024-12-27",
-     "home": "Arouca",
-     "away": "Gil Vicente",
-     "hg": 1,
-     "ag": 1
-    },
-    {
-     "date": "2024-04-26",
-     "home": "Gil Vicente",
-     "away": "Arouca",
-     "hg": 2,
-     "ag": 2
-    }
-   ]
-  },
-  {
-   "id": "fd567394",
-   "league": "pp",
-   "kickoff": "2026-12-28T20:45:00Z",
-   "home": {
-    "name": "Porto",
-    "venue": {
-     "gp": 7,
-     "gf": 2.57,
-     "ga": 0.57,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 43,
-     "o25": 57,
-     "cs": 57,
-     "fts": 0
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 2.53,
-     "ga": 0.8,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 53,
-     "o25": 67,
-     "cs": 47,
-     "fts": 0
-    },
-    "form": [
-     "W",
-     "W",
-     "D",
-     "W",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 1,
-      "pts": 43,
-      "p": 15,
-      "w": 14,
-      "d": 1,
-      "l": 0,
-      "gf": 38,
-      "ga": 12,
-      "size": 18
-     },
-     "home": {
-      "p": 7,
-      "w": 7,
-      "d": 0,
-      "l": 0,
-      "gf": 18,
-      "ga": 4,
-      "pts": 21,
-      "pos": 1,
-      "size": 18
-     },
-     "away": {
-      "p": 8,
-      "w": 7,
-      "d": 1,
-      "l": 0,
-      "gf": 20,
-      "ga": 8,
-      "pts": 22,
-      "pos": 1,
-      "size": 18
-     }
-    }
-   },
-   "away": {
-    "name": "CD Nacional",
-    "venue": {
-     "gp": 7,
-     "gf": 1.0,
-     "ga": 1.43,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 43,
-     "o25": 43,
-     "cs": 14,
-     "fts": 43
-    },
-    "overall": {
-     "gp": 15,
-     "gf": 1.0,
-     "ga": 1.67,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 40,
-     "o25": 47,
-     "cs": 27,
-     "fts": 33
-    },
-    "form": [
-     "W",
-     "W",
-     "L",
-     "W",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 11,
-      "pts": 17,
-      "p": 15,
-      "w": 5,
-      "d": 2,
-      "l": 8,
-      "gf": 15,
-      "ga": 25,
-      "size": 18
-     },
-     "home": {
-      "p": 8,
-      "w": 3,
-      "d": 1,
-      "l": 4,
-      "gf": 8,
-      "ga": 15,
-      "pts": 10,
-      "pos": 10,
-      "size": 18
-     },
-     "away": {
-      "p": 7,
-      "w": 2,
-      "d": 1,
-      "l": 4,
-      "gf": 7,
-      "ga": 10,
-      "pts": 7,
-      "pos": 13,
-      "size": 18
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-02-15",
-     "home": "CD Nacional",
-     "away": "Porto",
-     "hg": 0,
-     "ag": 1
-    },
-    {
-     "date": "2025-09-13",
-     "home": "Porto",
-     "away": "CD Nacional",
-     "hg": 1,
-     "ag": 0
-    },
-    {
-     "date": "2025-05-17",
-     "home": "Porto",
-     "away": "CD Nacional",
-     "hg": 3,
-     "ag": 0
-    },
-    {
-     "date": "2025-01-12",
-     "home": "CD Nacional",
-     "away": "Porto",
-     "hg": 2,
-     "ag": 0
-    }
-   ]
-  },
   {
    "id": "fd562044",
    "league": "ch",
@@ -858,7 +277,7 @@
       "gf": 8,
       "ga": 8,
       "pts": 10,
-      "pos": 7,
+      "pos": 8,
       "size": 18
      }
     }
@@ -935,7 +354,7 @@
       "gf": 13,
       "ga": 13,
       "pts": 9,
-      "pos": 8,
+      "pos": 10,
       "size": 18
      }
     }
@@ -5261,7 +4680,7 @@
       "gf": 11,
       "ga": 11,
       "pts": 9,
-      "pos": 9,
+      "pos": 11,
       "size": 18
      }
     }
@@ -13316,7 +12735,7 @@
       "gf": 12,
       "ga": 12,
       "pts": 11,
-      "pos": 6,
+      "pos": 7,
       "size": 18
      }
     }
@@ -15097,7 +14516,7 @@
       "gf": 5,
       "ga": 9,
       "pts": 7,
-      "pos": 14,
+      "pos": 13,
       "size": 18
      }
     }
@@ -15135,6 +14554,391 @@
      "date": "2024-05-04",
      "home": "Rio Ave",
      "away": "Vitória SC",
+     "hg": 2,
+     "ag": 1
+    }
+   ]
+  },
+  {
+   "id": "fd564803",
+   "league": "ll",
+   "kickoff": "2027-01-04T20:00:00Z",
+   "home": {
+    "name": "Real Betis",
+    "venue": {
+     "gp": 8,
+     "gf": 1.62,
+     "ga": 1.25,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 38,
+     "cs": 38,
+     "fts": 12
+    },
+    "overall": {
+     "gp": 17,
+     "gf": 1.71,
+     "ga": 1.47,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 59,
+     "o25": 41,
+     "cs": 35,
+     "fts": 12
+    },
+    "form": [
+     "D",
+     "L",
+     "W",
+     "D",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 4,
+      "pts": 31,
+      "p": 17,
+      "w": 9,
+      "d": 4,
+      "l": 4,
+      "gf": 29,
+      "ga": 25,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 5,
+      "d": 1,
+      "l": 2,
+      "gf": 13,
+      "ga": 10,
+      "pts": 16,
+      "pos": 5,
+      "size": 20
+     },
+     "away": {
+      "p": 9,
+      "w": 4,
+      "d": 3,
+      "l": 2,
+      "gf": 16,
+      "ga": 15,
+      "pts": 15,
+      "pos": 4,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Alavés",
+    "venue": {
+     "gp": 8,
+     "gf": 1.12,
+     "ga": 1.88,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 75,
+     "o25": 62,
+     "cs": 25,
+     "fts": 25
+    },
+    "overall": {
+     "gp": 17,
+     "gf": 1.59,
+     "ga": 1.41,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 65,
+     "o25": 59,
+     "cs": 29,
+     "fts": 18
+    },
+    "form": [
+     "W",
+     "W",
+     "D",
+     "D",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 9,
+      "pts": 24,
+      "p": 17,
+      "w": 6,
+      "d": 6,
+      "l": 5,
+      "gf": 27,
+      "ga": 24,
+      "size": 20
+     },
+     "home": {
+      "p": 9,
+      "w": 5,
+      "d": 2,
+      "l": 2,
+      "gf": 18,
+      "ga": 9,
+      "pts": 17,
+      "pos": 3,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 1,
+      "d": 4,
+      "l": 3,
+      "gf": 9,
+      "ga": 15,
+      "pts": 7,
+      "pos": 13,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-01-25",
+     "home": "Alavés",
+     "away": "Real Betis",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2025-08-22",
+     "home": "Real Betis",
+     "away": "Alavés",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2025-01-18",
+     "home": "Real Betis",
+     "away": "Alavés",
+     "hg": 1,
+     "ag": 3
+    },
+    {
+     "date": "2024-08-25",
+     "home": "Alavés",
+     "away": "Real Betis",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2024-02-18",
+     "home": "Real Betis",
+     "away": "Alavés",
+     "hg": 0,
+     "ag": 0
+    }
+   ]
+  },
+  {
+   "id": "fd567348",
+   "league": "pp",
+   "kickoff": "2027-01-04T20:15:00Z",
+   "home": {
+    "name": "Estoril Praia",
+    "venue": {
+     "gp": 7,
+     "gf": 0.71,
+     "ga": 1.14,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 43,
+     "o25": 29,
+     "cs": 43,
+     "fts": 43
+    },
+    "overall": {
+     "gp": 14,
+     "gf": 0.64,
+     "ga": 1.86,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 21,
+     "fts": 43
+    },
+    "form": [
+     "L",
+     "L",
+     "D",
+     "W",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 18,
+      "pts": 6,
+      "p": 14,
+      "w": 1,
+      "d": 3,
+      "l": 10,
+      "gf": 9,
+      "ga": 26,
+      "size": 18
+     },
+     "home": {
+      "p": 7,
+      "w": 1,
+      "d": 3,
+      "l": 3,
+      "gf": 5,
+      "ga": 8,
+      "pts": 6,
+      "pos": 15,
+      "size": 18
+     },
+     "away": {
+      "p": 7,
+      "w": 0,
+      "d": 0,
+      "l": 7,
+      "gf": 4,
+      "ga": 18,
+      "pts": 0,
+      "pos": 18,
+      "size": 18
+     }
+    }
+   },
+   "away": {
+    "name": "Marítimo",
+    "venue": {
+     "gp": 7,
+     "gf": 1.14,
+     "ga": 2.29,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 86,
+     "o25": 71,
+     "cs": 0,
+     "fts": 14
+    },
+    "overall": {
+     "gp": 15,
+     "gf": 0.93,
+     "ga": 2.07,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 67,
+     "o25": 67,
+     "cs": 7,
+     "fts": 27
+    },
+    "form": [
+     "L",
+     "L",
+     "L",
+     "D",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 17,
+      "pts": 9,
+      "p": 15,
+      "w": 2,
+      "d": 3,
+      "l": 10,
+      "gf": 14,
+      "ga": 31,
+      "size": 18
+     },
+     "home": {
+      "p": 8,
+      "w": 1,
+      "d": 1,
+      "l": 6,
+      "gf": 6,
+      "ga": 15,
+      "pts": 4,
+      "pos": 17,
+      "size": 18
+     },
+     "away": {
+      "p": 7,
+      "w": 1,
+      "d": 2,
+      "l": 4,
+      "gf": 8,
+      "ga": 16,
+      "pts": 5,
+      "pos": 16,
+      "size": 18
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2023-05-27",
+     "home": "Estoril Praia",
+     "away": "Marítimo",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2023-01-22",
+     "home": "Marítimo",
+     "away": "Estoril Praia",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2022-02-05",
+     "home": "Marítimo",
+     "away": "Estoril Praia",
+     "hg": 0,
+     "ag": 0
+    },
+    {
+     "date": "2021-08-27",
+     "home": "Estoril Praia",
+     "away": "Marítimo",
      "hg": 2,
      "ag": 1
     }
