@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:07+00:00",
+ "updated": "2027-01-01T13:40+00:00",
  "source": "football-data.org",
  "demo": false,
  "season": "2026/27",
@@ -19,174 +19,6 @@
   "br": "Brasileirão"
  },
  "matches": [
-  {
-   "id": "fd562059",
-   "league": "ch",
-   "kickoff": "2027-01-01T12:30:00Z",
-   "home": {
-    "name": "Millwall",
-    "venue": {
-     "gp": 12,
-     "gf": 1.83,
-     "ga": 1.33,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 50,
-     "o25": 67,
-     "cs": 17,
-     "fts": 33
-    },
-    "overall": {
-     "gp": 24,
-     "gf": 1.46,
-     "ga": 1.58,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 54,
-     "o25": 67,
-     "cs": 21,
-     "fts": 25
-    },
-    "form": [
-     "D",
-     "D",
-     "D",
-     "W",
-     "W"
-    ],
-    "table": {
-     "total": {
-      "pos": 16,
-      "pts": 30,
-      "p": 24,
-      "w": 8,
-      "d": 6,
-      "l": 10,
-      "gf": 35,
-      "ga": 38,
-      "size": 24
-     },
-     "home": {
-      "p": 12,
-      "w": 4,
-      "d": 4,
-      "l": 4,
-      "gf": 22,
-      "ga": 16,
-      "pts": 16,
-      "pos": 18,
-      "size": 24
-     },
-     "away": {
-      "p": 12,
-      "w": 4,
-      "d": 2,
-      "l": 6,
-      "gf": 13,
-      "ga": 22,
-      "pts": 14,
-      "pos": 13,
-      "size": 24
-     }
-    }
-   },
-   "away": {
-    "name": "Wolverhampton",
-    "venue": {
-     "gp": 12,
-     "gf": 1.25,
-     "ga": 1.17,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 58,
-     "o25": 50,
-     "cs": 33,
-     "fts": 25
-    },
-    "overall": {
-     "gp": 24,
-     "gf": 1.67,
-     "ga": 1.08,
-     "xg": null,
-     "xga": null,
-     "shots": null,
-     "sot": null,
-     "corners": null,
-     "cards": null,
-     "statsGp": 0,
-     "btts": 62,
-     "o25": 58,
-     "cs": 33,
-     "fts": 12
-    },
-    "form": [
-     "W",
-     "D",
-     "L",
-     "D",
-     "D"
-    ],
-    "table": {
-     "total": {
-      "pos": 3,
-      "pts": 44,
-      "p": 24,
-      "w": 12,
-      "d": 8,
-      "l": 4,
-      "gf": 40,
-      "ga": 26,
-      "size": 24
-     },
-     "home": {
-      "p": 12,
-      "w": 7,
-      "d": 4,
-      "l": 1,
-      "gf": 25,
-      "ga": 12,
-      "pts": 25,
-      "pos": 3,
-      "size": 24
-     },
-     "away": {
-      "p": 12,
-      "w": 5,
-      "d": 4,
-      "l": 3,
-      "gf": 15,
-      "ga": 14,
-      "pts": 19,
-      "pos": 5,
-      "size": 24
-     }
-    }
-   },
-   "h2h": [
-    {
-     "date": "2026-12-12",
-     "home": "Wolverhampton",
-     "away": "Millwall",
-     "hg": 1,
-     "ag": 1
-    }
-   ]
-  },
   {
    "id": "fd562049",
    "league": "ch",
@@ -13492,6 +13324,587 @@
      "away": "Man City",
      "hg": 1,
      "ag": 3
+    }
+   ]
+  },
+  {
+   "id": "fd558460",
+   "league": "sa",
+   "kickoff": "2027-01-07T17:30:00Z",
+   "home": {
+    "name": "Sassuolo",
+    "venue": {
+     "gp": 8,
+     "gf": 1.75,
+     "ga": 2.12,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 75,
+     "o25": 62,
+     "cs": 12,
+     "fts": 25
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 1.38,
+     "ga": 2.12,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 69,
+     "o25": 69,
+     "cs": 12,
+     "fts": 25
+    },
+    "form": [
+     "L",
+     "D",
+     "L",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 15,
+      "pts": 15,
+      "p": 16,
+      "w": 4,
+      "d": 3,
+      "l": 9,
+      "gf": 22,
+      "ga": 34,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 3,
+      "d": 2,
+      "l": 3,
+      "gf": 14,
+      "ga": 17,
+      "pts": 11,
+      "pos": 11,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 1,
+      "d": 1,
+      "l": 6,
+      "gf": 8,
+      "ga": 17,
+      "pts": 4,
+      "pos": 18,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Udinese",
+    "venue": {
+     "gp": 8,
+     "gf": 1.38,
+     "ga": 2.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 62,
+     "o25": 62,
+     "cs": 25,
+     "fts": 25
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 1.12,
+     "ga": 2.06,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 56,
+     "o25": 56,
+     "cs": 19,
+     "fts": 31
+    },
+    "form": [
+     "D",
+     "W",
+     "L",
+     "L",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 18,
+      "pts": 12,
+      "p": 16,
+      "w": 3,
+      "d": 3,
+      "l": 10,
+      "gf": 18,
+      "ga": 33,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 1,
+      "d": 1,
+      "l": 6,
+      "gf": 7,
+      "ga": 17,
+      "pts": 4,
+      "pos": 19,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 2,
+      "d": 2,
+      "l": 4,
+      "gf": 11,
+      "ga": 16,
+      "pts": 8,
+      "pos": 14,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-15",
+     "home": "Udinese",
+     "away": "Sassuolo",
+     "hg": 1,
+     "ag": 2
+    },
+    {
+     "date": "2025-09-28",
+     "home": "Sassuolo",
+     "away": "Udinese",
+     "hg": 3,
+     "ag": 1
+    },
+    {
+     "date": "2024-04-01",
+     "home": "Sassuolo",
+     "away": "Udinese",
+     "hg": 1,
+     "ag": 1
+    },
+    {
+     "date": "2023-12-17",
+     "home": "Udinese",
+     "away": "Sassuolo",
+     "hg": 2,
+     "ag": 2
+    },
+    {
+     "date": "2023-02-12",
+     "home": "Udinese",
+     "away": "Sassuolo",
+     "hg": 2,
+     "ag": 2
+    }
+   ]
+  },
+  {
+   "id": "fd558463",
+   "league": "sa",
+   "kickoff": "2027-01-07T19:45:00Z",
+   "home": {
+    "name": "Napoli",
+    "venue": {
+     "gp": 8,
+     "gf": 1.38,
+     "ga": 1.0,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 38,
+     "cs": 38,
+     "fts": 12
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 1.38,
+     "ga": 1.12,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 38,
+     "cs": 31,
+     "fts": 25
+    },
+    "form": [
+     "W",
+     "D",
+     "L",
+     "D",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 10,
+      "pts": 21,
+      "p": 16,
+      "w": 5,
+      "d": 6,
+      "l": 5,
+      "gf": 22,
+      "ga": 18,
+      "size": 20
+     },
+     "home": {
+      "p": 8,
+      "w": 3,
+      "d": 3,
+      "l": 2,
+      "gf": 11,
+      "ga": 8,
+      "pts": 12,
+      "pos": 10,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 2,
+      "d": 3,
+      "l": 3,
+      "gf": 11,
+      "ga": 10,
+      "pts": 9,
+      "pos": 9,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Cagliari",
+    "venue": {
+     "gp": 9,
+     "gf": 0.89,
+     "ga": 1.89,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 44,
+     "o25": 56,
+     "cs": 22,
+     "fts": 33
+    },
+    "overall": {
+     "gp": 16,
+     "gf": 0.69,
+     "ga": 1.38,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 31,
+     "o25": 31,
+     "cs": 31,
+     "fts": 44
+    },
+    "form": [
+     "L",
+     "L",
+     "L",
+     "D",
+     "L"
+    ],
+    "table": {
+     "total": {
+      "pos": 13,
+      "pts": 17,
+      "p": 16,
+      "w": 5,
+      "d": 2,
+      "l": 9,
+      "gf": 11,
+      "ga": 22,
+      "size": 20
+     },
+     "home": {
+      "p": 7,
+      "w": 2,
+      "d": 2,
+      "l": 3,
+      "gf": 3,
+      "ga": 5,
+      "pts": 8,
+      "pos": 16,
+      "size": 20
+     },
+     "away": {
+      "p": 9,
+      "w": 3,
+      "d": 0,
+      "l": 6,
+      "gf": 8,
+      "ga": 17,
+      "pts": 9,
+      "pos": 11,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-20",
+     "home": "Cagliari",
+     "away": "Napoli",
+     "hg": 0,
+     "ag": 1
+    },
+    {
+     "date": "2025-08-30",
+     "home": "Napoli",
+     "away": "Cagliari",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2025-05-23",
+     "home": "Napoli",
+     "away": "Cagliari",
+     "hg": 2,
+     "ag": 0
+    },
+    {
+     "date": "2024-09-15",
+     "home": "Cagliari",
+     "away": "Napoli",
+     "hg": 0,
+     "ag": 4
+    }
+   ]
+  },
+  {
+   "id": "fd560734",
+   "league": "pl",
+   "kickoff": "2027-01-07T20:00:00Z",
+   "home": {
+    "name": "Man United",
+    "venue": {
+     "gp": 9,
+     "gf": 1.89,
+     "ga": 1.78,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 44,
+     "o25": 56,
+     "cs": 22,
+     "fts": 33
+    },
+    "overall": {
+     "gp": 18,
+     "gf": 1.39,
+     "ga": 1.94,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 56,
+     "o25": 56,
+     "cs": 11,
+     "fts": 33
+    },
+    "form": [
+     "W",
+     "L",
+     "L",
+     "W",
+     "W"
+    ],
+    "table": {
+     "total": {
+      "pos": 15,
+      "pts": 17,
+      "p": 18,
+      "w": 4,
+      "d": 5,
+      "l": 9,
+      "gf": 25,
+      "ga": 35,
+      "size": 20
+     },
+     "home": {
+      "p": 9,
+      "w": 4,
+      "d": 2,
+      "l": 3,
+      "gf": 17,
+      "ga": 16,
+      "pts": 14,
+      "pos": 10,
+      "size": 20
+     },
+     "away": {
+      "p": 9,
+      "w": 0,
+      "d": 3,
+      "l": 6,
+      "gf": 8,
+      "ga": 19,
+      "pts": 3,
+      "pos": 20,
+      "size": 20
+     }
+    }
+   },
+   "away": {
+    "name": "Newcastle",
+    "venue": {
+     "gp": 8,
+     "gf": 1.88,
+     "ga": 1.25,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 50,
+     "o25": 50,
+     "cs": 50,
+     "fts": 0
+    },
+    "overall": {
+     "gp": 18,
+     "gf": 1.56,
+     "ga": 1.39,
+     "xg": null,
+     "xga": null,
+     "shots": null,
+     "sot": null,
+     "corners": null,
+     "cards": null,
+     "statsGp": 0,
+     "btts": 61,
+     "o25": 61,
+     "cs": 22,
+     "fts": 17
+    },
+    "form": [
+     "L",
+     "W",
+     "W",
+     "L",
+     "D"
+    ],
+    "table": {
+     "total": {
+      "pos": 9,
+      "pts": 26,
+      "p": 18,
+      "w": 7,
+      "d": 5,
+      "l": 6,
+      "gf": 28,
+      "ga": 25,
+      "size": 20
+     },
+     "home": {
+      "p": 10,
+      "w": 2,
+      "d": 4,
+      "l": 4,
+      "gf": 13,
+      "ga": 15,
+      "pts": 10,
+      "pos": 16,
+      "size": 20
+     },
+     "away": {
+      "p": 8,
+      "w": 5,
+      "d": 1,
+      "l": 2,
+      "gf": 15,
+      "ga": 10,
+      "pts": 16,
+      "pos": 3,
+      "size": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-12-02",
+     "home": "Newcastle",
+     "away": "Man United",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2026-03-04",
+     "home": "Newcastle",
+     "away": "Man United",
+     "hg": 2,
+     "ag": 1
+    },
+    {
+     "date": "2025-12-26",
+     "home": "Man United",
+     "away": "Newcastle",
+     "hg": 1,
+     "ag": 0
+    },
+    {
+     "date": "2025-04-13",
+     "home": "Newcastle",
+     "away": "Man United",
+     "hg": 4,
+     "ag": 1
+    },
+    {
+     "date": "2024-12-30",
+     "home": "Man United",
+     "away": "Newcastle",
+     "hg": 0,
+     "ag": 2
     }
    ]
   }
